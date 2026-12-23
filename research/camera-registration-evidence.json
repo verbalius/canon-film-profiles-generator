@@ -1,0 +1,34 @@
+{
+  "scope": "Shows that looks from this project were registered on a physical G7 X Mark III and used to take photographs. Not a colour-accuracy measurement.",
+  "method": "Canon maker notes of the owner's RAW files read with ExifTool: PictureStyle and CustomPictureStyleFileName. The camera writes them when the photograph is taken.",
+  "camera": "Canon PowerShot G7 X Mark III",
+  "captured": "2026-12-16",
+  "photographs": [
+    {
+      "raw_file": "IMG_9549.CR3",
+      "raw_sha256": "770a5b40b9fe8e2875e100fb5075d3b8485d557640af0b4ccebe0a408c14d571",
+      "raw_redistributed": false,
+      "look": "Portra 400+",
+      "custom_picture_style_name_in_raw": "G7X Portra 400+"
+    },
+    {
+      "raw_file": "IMG_9554.CR3",
+      "raw_sha256": "f96cdcf1568f192839b42446cfab5b44cc44e86ab05f4f315b8bdc8d26c0736f",
+      "raw_redistributed": false,
+      "look": "Kodachrome 64+",
+      "custom_picture_style_name_in_raw": "G7X Kodachrome 64+"
+    },
+    {
+      "raw_file": "IMG_9557.CR3",
+      "raw_sha256": "c760652518b7c42ca25c060940e84138cb935914e470de7656498ddfcfec25f8",
+      "raw_redistributed": false,
+      "look": "Kodachrome 64+",
+      "custom_picture_style_name_in_raw": "G7X Kodachrome 64+"
+    }
+  ],
+  "limits": [
+    "The RAW records the style's title, not its file hash. The registered files may be earlier bakes than the current ones; both looks have since been re-baked with softer gamut containment.",
+    "Only Portra 400+ and Kodachrome 64+ are shown by these files.",
+    "Camera JPEG colour has not been measured against the LUTs under controlled conditions."
+  ]
+}

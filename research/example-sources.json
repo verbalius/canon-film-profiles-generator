@@ -1,0 +1,182 @@
+{
+  "schema_version": 3,
+  "purpose": "Identical-input comparisons of every look on G7 X Mark III RAW files.",
+  "development": "Canon Digital Photo Professional exports of each RAW in sRGB, once in the Neutral and once in the Standard Picture Style. Neutral is the input for the looks; Standard is the comparison image. Reduced to 1920 px longest edge, JPEG quality 90, embedded sRGB, no metadata. DPP renderings, not JPEGs made by the camera.",
+  "images": [
+    {
+      "id": "img-9059",
+      "name": "Salvia and red flowers",
+      "role": "colour",
+      "camera": "Canon PowerShot G7 X Mark III",
+      "neutral_export": "IMG_9059_n.JPG",
+      "neutral_export_sha256": "c9a663acb3a4c8915939e9aa838403769d706f543cb777dda23dea9c7031b40c",
+      "standard_export": "IMG_9059_s.JPG",
+      "standard_export_sha256": "e18fd7ba9bfbae32c5e9c04e9ad6aea936d35defc2b8547ff08fdae7f593460e",
+      "exports_redistributed": false,
+      "export_dimensions": [
+        3648,
+        5472
+      ],
+      "centre_crop_fraction": 1.0,
+      "path": "examples/source/img-9059.jpg",
+      "output_dimensions": [
+        1280,
+        1920
+      ],
+      "output_sha256": "5da7b32413ec5e0a0d59db93a68e7dceeec791d2b0426e8943982609d55406c3",
+      "output_bytes": 906095,
+      "standard_path": "examples/standard/img-9059.jpg",
+      "standard_sha256": "41e9b86ffaf74a4ca4890598fc8bdf9f8c7f0e2f163b7369842721f0c80df611"
+    },
+    {
+      "id": "img-9367",
+      "name": "Street corner",
+      "role": "gallery",
+      "camera": "Canon PowerShot G7 X Mark III",
+      "neutral_export": "IMG_9367_n.JPG",
+      "neutral_export_sha256": "90d73b52cbe6aa45fe5ac237b8973d1852cd7d0883cec35e0f6ea75f878d14a4",
+      "standard_export": "IMG_9367_s.JPG",
+      "standard_export_sha256": "ca1a0689096fcfc1d3032e8db4343ee8ffc58ff377d9de0622ccd5e0c78dd36e",
+      "exports_redistributed": false,
+      "export_dimensions": [
+        3648,
+        5472
+      ],
+      "centre_crop_fraction": 1.0,
+      "path": "examples/source/img-9367.jpg",
+      "output_dimensions": [
+        1280,
+        1920
+      ],
+      "output_sha256": "4e5c56dc3856920b668ee2575c1994fff1c7b186104a987daa8e4f1053adf2c3",
+      "output_bytes": 452689,
+      "standard_path": "examples/standard/img-9367.jpg",
+      "standard_sha256": "24070c7f070cc9e374b1d9cbe34e8712c7dab99991a1447c6da6eea75bb7dd9d"
+    },
+    {
+      "id": "img-9554",
+      "name": "Boats on a calm bay",
+      "role": "main",
+      "camera": "Canon PowerShot G7 X Mark III",
+      "neutral_export": "IMG_9554_n.JPG",
+      "neutral_export_sha256": "2099ec8c9c2ec9deb03456df9a62202f3240e7b3f1ea521fc65425ba20263761",
+      "standard_export": "IMG_9554_s.JPG",
+      "standard_export_sha256": "4eb836620d5b8128e6219e8b145e554b5abff9f88db3f13a3909c3ebfa570e74",
+      "exports_redistributed": false,
+      "export_dimensions": [
+        5472,
+        3648
+      ],
+      "centre_crop_fraction": 1.0,
+      "path": "examples/source/img-9554.jpg",
+      "output_dimensions": [
+        1920,
+        1280
+      ],
+      "output_sha256": "86405e5ec5ad776ae3d0f8a8340071d1e5cf9e2db6fff36b16a12f25590bff69",
+      "output_bytes": 397911,
+      "standard_path": "examples/standard/img-9554.jpg",
+      "standard_sha256": "41e3e11bf2746aeb169fe296500184256195332146467d4163db23ab235e53d4"
+    },
+    {
+      "id": "img-8982",
+      "name": "Exhibition hall at dusk",
+      "role": "gallery",
+      "camera": "Canon PowerShot G7 X Mark III",
+      "neutral_export": "IMG_8982_n.JPG",
+      "neutral_export_sha256": "b582802f77b08faf128f7f0f3db5c6740101c065f22eb961db9d87070e54cf0a",
+      "standard_export": "IMG_8982_s.JPG",
+      "standard_export_sha256": "ea16e8d6bf3bc31b7d297bb6c0c1c38867a33c0029790653c20565fb2d79dd1d",
+      "exports_redistributed": false,
+      "export_dimensions": [
+        5472,
+        3648
+      ],
+      "centre_crop_fraction": 1.0,
+      "path": "examples/source/img-8982.jpg",
+      "output_dimensions": [
+        1920,
+        1280
+      ],
+      "output_sha256": "a5bbf1782625ef350d31ce85e92ea78467611e46dda2447311a3886220b2f377",
+      "output_bytes": 390114,
+      "standard_path": "examples/standard/img-8982.jpg",
+      "standard_sha256": "32ef7afcab129adb06e89dd86f3ce481656e7d3bf37523d38681629475d3e6e1"
+    },
+    {
+      "id": "img-9417",
+      "name": "Geese by a pond",
+      "role": "gallery",
+      "camera": "Canon PowerShot G7 X Mark III",
+      "neutral_export": "IMG_9417_n.JPG",
+      "neutral_export_sha256": "c3a2fb9e54a0d3c5d3b8416c0ca081021bfe56f0ff769af349a15175ef6c2111",
+      "standard_export": "IMG_9417_s.JPG",
+      "standard_export_sha256": "f956df859e45f997c92a855538cc22c7ef97e4869b169cba4a44ddfdaed8a530",
+      "exports_redistributed": false,
+      "export_dimensions": [
+        5472,
+        3648
+      ],
+      "centre_crop_fraction": 1.0,
+      "path": "examples/source/img-9417.jpg",
+      "output_dimensions": [
+        1920,
+        1280
+      ],
+      "output_sha256": "aac5a5b251af47f01b91492d2fafe9c0005b69a19ccb0631178e33d13270eeb4",
+      "output_bytes": 831254,
+      "standard_path": "examples/standard/img-9417.jpg",
+      "standard_sha256": "96541f4dc287a32f4ad2e2fe0d6690c53e39b52e1b1bc19aee7533fe0d483c4a"
+    },
+    {
+      "id": "img-9549",
+      "name": "Fishing nets and floats",
+      "role": "gallery",
+      "camera": "Canon PowerShot G7 X Mark III",
+      "neutral_export": "IMG_9549_n.JPG",
+      "neutral_export_sha256": "d4193f6aef21d19990f02f9ca00a51121e23758942460351af5f8e1047d45802",
+      "standard_export": "IMG_9549_s.JPG",
+      "standard_export_sha256": "a8cf20248337bf9d89cc51777fa5787555c62c7facfa2376be48068faf3ce2ad",
+      "exports_redistributed": false,
+      "export_dimensions": [
+        5472,
+        3648
+      ],
+      "centre_crop_fraction": 1.0,
+      "path": "examples/source/img-9549.jpg",
+      "output_dimensions": [
+        1920,
+        1280
+      ],
+      "output_sha256": "36e537f4044feb067c0e12f24a86d6a11522d169a616b2ae157bba88d20d4786",
+      "output_bytes": 616080,
+      "standard_path": "examples/standard/img-9549.jpg",
+      "standard_sha256": "701cc690efb9454e02a65b553d8a0b51976c3532d7de3ba6ad9976ccf80cfc8d"
+    },
+    {
+      "id": "img-9557",
+      "name": "Dog on a tiled balcony",
+      "role": "gallery",
+      "camera": "Canon PowerShot G7 X Mark III",
+      "neutral_export": "IMG_9557_n.JPG",
+      "neutral_export_sha256": "8f0ba656c8a306a73859d48f0509b108b39ed0c1a180ef80e2283945807e637b",
+      "standard_export": "IMG_9557_s.JPG",
+      "standard_export_sha256": "1da1820bb5e395eda00cbdb85a347bcb6cd9aae141baa8335bae02ab2f595623",
+      "exports_redistributed": false,
+      "export_dimensions": [
+        5472,
+        3648
+      ],
+      "centre_crop_fraction": 1.0,
+      "path": "examples/source/img-9557.jpg",
+      "output_dimensions": [
+        1920,
+        1280
+      ],
+      "output_sha256": "647ceff39bd54b24e9e8b9161657aead6f0921af0bd781ee5e87e03f98544d1b",
+      "output_bytes": 726388,
+      "standard_path": "examples/standard/img-9557.jpg",
+      "standard_sha256": "ea1f12e6dd1bd7170a81ba227b6472bd3c3393d53326b2379eefbfeddf4de98f"
+    }
+  ]
+}

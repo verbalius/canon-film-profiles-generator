@@ -1,0 +1,98 @@
+Film Profiles for Canon (formerly G7X Film Lab), unreleased
+
+- Rename the project, since the looks are not tied to one camera. Style titles
+  drop their "G7X" prefix (Portra 400+, not G7X Portra 400+), so register the
+  files again to see the new names. Colours are unchanged. The Python package is
+  now filmprofiles and the desktop command film-profiles.
+- Remove leftovers: the OPEN-ME launchers (open index.html instead), the review
+  of the replaced example photos, an old build-environment record and the unused
+  matplotlib dependency.
+- Make the examples from Canon Digital Photo Professional exports: the looks are
+  applied to Canon's own Neutral rendering and compared with its own Standard
+  rendering. This replaces the LibRaw development, the per-photo brightening and
+  the simulated Standard (scripts/fit_standard.py). The looks are unchanged.
+- Contain colours that the creative grade pushes out of sRGB softly instead of
+  clipping them. This changes the LUTs and PF3s of Kodachrome 64+, Portra 400+,
+  Gold 200+, Ektar 100+, Pro 400H+, Infrared Color and Infrared Color+; register
+  them again to use the new versions. Gold 200+ and Infrared Color+ change most.
+  The other eight looks are unchanged. validate.py now rejects clipped LUTs.
+- Keep the native Canon receipts of the original five looks when re-baking.
+- Describe slide-based looks correctly in the CUBE headers (viewed directly, no
+  print stage). Colours are unchanged.
+- Take look counts from the look list, check the "Original" comparison images,
+  and remove a check record for the deleted START-HERE.html.
+- Correct the documentation: Portra 400+ and Kodachrome 64+ have been used on a
+  real camera, "Original" is a simulated Canon Standard, and LibRaw sets the
+  brightness of each example photo.
+- Remove the preview sheets (previews/) and START-HERE.html. Examples are now on
+  one page: index.html, also at https://verbalius.github.io/canon-film-profiles-generator/
+- Give the camera files readable names, such as Portra-400+.PF3 instead of
+  G7P400P.PF3. Only the file names changed, so looks already on a camera stay
+  valid. docs/VALIDATION.md lists the earlier names of the original five.
+- Add scripts/update_photos.py: put CR3 files in examples/source, run it, and
+  the examples, credits and site are rebuilt. See docs/ADD_PHOTOS.md.
+- Give the comparison site a neutral dark grey theme and let each side show the
+  original or any look, so two looks can be compared directly.
+- Brighten three dark example photographs (+0.5 to +1.5 EV) before the looks
+  are applied. The looks themselves are unchanged.
+- Add graded HP5 Plus+ (HP5-Plus+.PF3) and Infrared Color+ (Infrared-Color+.PF3) looks:
+  more of the stock's own contrast, with lifted midtones; Infrared Color+ also
+  has richer reds and bluer teals. Not checked with native Canon software.
+- Add an HP5 Plus look (HP5-Plus.PF3, stock hp5plus400, black and white) and an
+  Infrared Color look (Infrared-Color.PF3, stock infraredcolor) from the same pinned
+  Fotufilm revision. Infrared Color is a creative false-colour stock worked out
+  from visible RGB, with a fixed black-point correction (negative fade) because
+  the model's own black is about 0.08. Neither PF3 has been checked with native
+  Canon software. Existing looks are unchanged.
+- Add five graded "+" looks: Kodachrome 64+, Portra 400+, Gold 200+,
+  Ektar 100+ and Pro 400H+ (G7K64P, G7P400P, G7G200P, G7E100P, G7F400P).
+  They keep more of the film's own contrast and colour cast, then get a fixed
+  creative grade (Oklab brightness, fade, saturation, hue bands and
+  shadow/highlight tints); Kodachrome 64+ is brighter. The six measured looks
+  are unchanged. The + PF3s have not been checked with native Canon software.
+- Compare the examples with Canon Standard instead of the neutral development,
+  using a table fitted to a DPReview studio RAW shot in Standard
+  (scripts/fit_standard.py).
+- Add a Kodachrome 64 look from the same pinned Fotufilm revision: a reversal
+  stock viewed as a direct positive, with stock-ramp share 0.65, black 0.015
+  and white 0.920 (limited by the clear film base). Its PF3 has not been
+  checked with native Canon software.
+- Add a datasheet check of its characteristic curves against Kodak E-55.
+- Set camera sharpness strength 5 (fineness 2, threshold 4) in all
+  PF3s, matching the owner's preferred style. Sharpness is a camera control and
+  does not change the LUTs. For the original five, only control 0x1030 changed;
+  their Canon native receipts refer to the otherwise identical strength-0 files,
+  which validate.py rebuilds and checks.
+- Name the look Kodachrome 64 (Kodachrome-64.PF3).
+- Replace the example photographs with seven own G7 X Mark III RAW
+  files developed neutrally at
+  1920 px by scripts/develop_examples.py, with look renders at 1920 px; RAW
+  files are never packaged.
+- Explain how the looks differ in the guide.
+- Add a GitHub Pages comparison site (index.html).
+- Add sources and references to the README; this project is based on
+  Nielk74/g7x-film-lab and maintained at verbalius/canon-film-profiles-generator.
+- Add an optional midtone_gamma to the display shaper (default 1.0 leaves
+  every existing look unchanged) and a per-look stock id to the bake.
+
+G7X Film Lab 0.1.0
+
+Original film data: Fotufilm, Copyright 2026 MUAStudio Inc.
+https://fotufilm.com
+https://github.com/DhaliwalX/fotufilm-engine
+Source revision: 3a789c436716c902654f248166ebb4f580611146
+Film profile and derived asset license: CC BY-SA 4.0.
+
+Project modifications by G7X Film Lab contributors:
+- Bake the Portra 400, Gold 200, Ektar 100, Pro 400H and Tri-X 400 profiles
+  into fixed, pointwise sRGB-to-sRGB color and tone transforms.
+- Use fixed 5500 K virtual scene light and fixed Digital Reference / Graded
+  Print. Preserve local cross-layer color interactions; disable spatial
+  diffusion, grain, halation, lens flare, adjacency and scene auto-metering.
+- Add an explicit display-input adaptation calibrated against each stock's
+  extended model gray ramp. Its authored finishing settings are recorded per
+  look; these are not additional manufacturer measurements.
+- Export 65-cubed desktop CUBE LUTs and independently authored Canon PF3 files.
+- Include original format tooling, numerical checks, source provenance and
+  photo examples. Physical film/camera matching is not established by these
+  software checks. No Canon firmware or Canon software is redistributed.

@@ -1,0 +1,781 @@
+{
+  "method": "Tetrahedral interpolation of the exact released CUBE; no extra grading, grain, sharpening or per-image auto settings.",
+  "scope": "Desktop LUT previews; not physical film scans or camera JPEGs.",
+  "baseline": {
+    "description": "Comparison images: Canon DPP Standard exports of the same RAW files.",
+    "renders": [
+      {
+        "source": "img-9059",
+        "output": "examples/standard/img-9059.jpg",
+        "sha256": "41e9b86ffaf74a4ca4890598fc8bdf9f8c7f0e2f163b7369842721f0c80df611"
+      },
+      {
+        "source": "img-9367",
+        "output": "examples/standard/img-9367.jpg",
+        "sha256": "24070c7f070cc9e374b1d9cbe34e8712c7dab99991a1447c6da6eea75bb7dd9d"
+      },
+      {
+        "source": "img-9554",
+        "output": "examples/standard/img-9554.jpg",
+        "sha256": "41e3e11bf2746aeb169fe296500184256195332146467d4163db23ab235e53d4"
+      },
+      {
+        "source": "img-8982",
+        "output": "examples/standard/img-8982.jpg",
+        "sha256": "32ef7afcab129adb06e89dd86f3ce481656e7d3bf37523d38681629475d3e6e1"
+      },
+      {
+        "source": "img-9417",
+        "output": "examples/standard/img-9417.jpg",
+        "sha256": "96541f4dc287a32f4ad2e2fe0d6690c53e39b52e1b1bc19aee7533fe0d483c4a"
+      },
+      {
+        "source": "img-9549",
+        "output": "examples/standard/img-9549.jpg",
+        "sha256": "701cc690efb9454e02a65b553d8a0b51976c3532d7de3ba6ad9976ccf80cfc8d"
+      },
+      {
+        "source": "img-9557",
+        "output": "examples/standard/img-9557.jpg",
+        "sha256": "ea1f12e6dd1bd7170a81ba227b6472bd3c3393d53326b2379eefbfeddf4de98f"
+      }
+    ]
+  },
+  "renders": [
+    {
+      "look": "kodachrome64",
+      "source": "img-9059",
+      "lut_sha256": "e39ee930e24c3def9933cad5bc0f6a1edc47a51244fcc67fbf1ce37c52b4df45",
+      "output": "examples/rendered/kodachrome64/img-9059.jpg",
+      "sha256": "c90aea3249becfe1826ecab6beff6ef1745c173091b5714526cca1c2c7542870"
+    },
+    {
+      "look": "kodachrome64",
+      "source": "img-9367",
+      "lut_sha256": "e39ee930e24c3def9933cad5bc0f6a1edc47a51244fcc67fbf1ce37c52b4df45",
+      "output": "examples/rendered/kodachrome64/img-9367.jpg",
+      "sha256": "1c0d064c85e0b80619c8381ea3e4cd9d206b4d24d38a52540568d01cf5226056"
+    },
+    {
+      "look": "kodachrome64",
+      "source": "img-9554",
+      "lut_sha256": "e39ee930e24c3def9933cad5bc0f6a1edc47a51244fcc67fbf1ce37c52b4df45",
+      "output": "examples/rendered/kodachrome64/img-9554.jpg",
+      "sha256": "e41d75b99c66b7bfd499bda95bdfb8c4bcc2eb2ab0a2aa9be90aa101e05bda06"
+    },
+    {
+      "look": "kodachrome64",
+      "source": "img-8982",
+      "lut_sha256": "e39ee930e24c3def9933cad5bc0f6a1edc47a51244fcc67fbf1ce37c52b4df45",
+      "output": "examples/rendered/kodachrome64/img-8982.jpg",
+      "sha256": "c53d80f19ea452464aa0f4d305e528c347de4fb525a4f1f3a4b243fff7a65399"
+    },
+    {
+      "look": "kodachrome64",
+      "source": "img-9417",
+      "lut_sha256": "e39ee930e24c3def9933cad5bc0f6a1edc47a51244fcc67fbf1ce37c52b4df45",
+      "output": "examples/rendered/kodachrome64/img-9417.jpg",
+      "sha256": "bdb4aae466473701f6fc0e7b46d2fd74259acd435f920a5991171d502747c89a"
+    },
+    {
+      "look": "kodachrome64",
+      "source": "img-9549",
+      "lut_sha256": "e39ee930e24c3def9933cad5bc0f6a1edc47a51244fcc67fbf1ce37c52b4df45",
+      "output": "examples/rendered/kodachrome64/img-9549.jpg",
+      "sha256": "fe36f74c55ea1d3d33613d6749330e4203a1c674f78c8647aa19798631a5cf0b"
+    },
+    {
+      "look": "kodachrome64",
+      "source": "img-9557",
+      "lut_sha256": "e39ee930e24c3def9933cad5bc0f6a1edc47a51244fcc67fbf1ce37c52b4df45",
+      "output": "examples/rendered/kodachrome64/img-9557.jpg",
+      "sha256": "33470332fff6560f00deedd927aee2560acdc6f6affa104ffcfc1628e7e80007"
+    },
+    {
+      "look": "kodachrome64plus",
+      "source": "img-9059",
+      "lut_sha256": "2380f5fa040fafc1f907ad732a40233b905b1e79aaa691c6bd651f3ad4b4e61d",
+      "output": "examples/rendered/kodachrome64plus/img-9059.jpg",
+      "sha256": "7f39aa1bb110c2c09d592bfe43e963ee9594de6dfe41bea80157313171778090"
+    },
+    {
+      "look": "kodachrome64plus",
+      "source": "img-9367",
+      "lut_sha256": "2380f5fa040fafc1f907ad732a40233b905b1e79aaa691c6bd651f3ad4b4e61d",
+      "output": "examples/rendered/kodachrome64plus/img-9367.jpg",
+      "sha256": "3f28f0c265a140cc18f75f3d5c3279cb171b8947b16aec0a0df84a8311b1c2de"
+    },
+    {
+      "look": "kodachrome64plus",
+      "source": "img-9554",
+      "lut_sha256": "2380f5fa040fafc1f907ad732a40233b905b1e79aaa691c6bd651f3ad4b4e61d",
+      "output": "examples/rendered/kodachrome64plus/img-9554.jpg",
+      "sha256": "dbe04c0dc61f863af3fe8b64724d8fdee81d26f2d5460400965b40c999c5f36a"
+    },
+    {
+      "look": "kodachrome64plus",
+      "source": "img-8982",
+      "lut_sha256": "2380f5fa040fafc1f907ad732a40233b905b1e79aaa691c6bd651f3ad4b4e61d",
+      "output": "examples/rendered/kodachrome64plus/img-8982.jpg",
+      "sha256": "89fb68a26825c849e6c44ad8572ce6cab77ed539de848facdeacc970deb10038"
+    },
+    {
+      "look": "kodachrome64plus",
+      "source": "img-9417",
+      "lut_sha256": "2380f5fa040fafc1f907ad732a40233b905b1e79aaa691c6bd651f3ad4b4e61d",
+      "output": "examples/rendered/kodachrome64plus/img-9417.jpg",
+      "sha256": "074f4a023d6857bb77aca00bdb075357f902734381c9b91884daab9923a0f6d0"
+    },
+    {
+      "look": "kodachrome64plus",
+      "source": "img-9549",
+      "lut_sha256": "2380f5fa040fafc1f907ad732a40233b905b1e79aaa691c6bd651f3ad4b4e61d",
+      "output": "examples/rendered/kodachrome64plus/img-9549.jpg",
+      "sha256": "2acd66344abd7a92503b7adfa896339f1ae56c0430b9a0e699b14ca11c7fc39b"
+    },
+    {
+      "look": "kodachrome64plus",
+      "source": "img-9557",
+      "lut_sha256": "2380f5fa040fafc1f907ad732a40233b905b1e79aaa691c6bd651f3ad4b4e61d",
+      "output": "examples/rendered/kodachrome64plus/img-9557.jpg",
+      "sha256": "e1ce2b1f8e1232724a4a4441b61e0559ea64989837aa62381417aabbc78f1765"
+    },
+    {
+      "look": "portra400",
+      "source": "img-9059",
+      "lut_sha256": "e69676076028331a5734e8680da37ef820af2d6740586498326f0a93fb5dc3ca",
+      "output": "examples/rendered/portra400/img-9059.jpg",
+      "sha256": "15a1606434219aa562456d3077bbb6bc204ae4b48922c19c8f7a5676d1a23e3f"
+    },
+    {
+      "look": "portra400",
+      "source": "img-9367",
+      "lut_sha256": "e69676076028331a5734e8680da37ef820af2d6740586498326f0a93fb5dc3ca",
+      "output": "examples/rendered/portra400/img-9367.jpg",
+      "sha256": "ce320c12e22ceba863dc0dc4f2b269ec8ec1de6428ab2f066d7eb28eb401b7eb"
+    },
+    {
+      "look": "portra400",
+      "source": "img-9554",
+      "lut_sha256": "e69676076028331a5734e8680da37ef820af2d6740586498326f0a93fb5dc3ca",
+      "output": "examples/rendered/portra400/img-9554.jpg",
+      "sha256": "fc9281815d86f052432f3579ee231f7efdf94bb71a9d89559cb43b23327716a7"
+    },
+    {
+      "look": "portra400",
+      "source": "img-8982",
+      "lut_sha256": "e69676076028331a5734e8680da37ef820af2d6740586498326f0a93fb5dc3ca",
+      "output": "examples/rendered/portra400/img-8982.jpg",
+      "sha256": "41ce59987b1a0dd55178535423e420940264f91140c14502e0dd0949d239947c"
+    },
+    {
+      "look": "portra400",
+      "source": "img-9417",
+      "lut_sha256": "e69676076028331a5734e8680da37ef820af2d6740586498326f0a93fb5dc3ca",
+      "output": "examples/rendered/portra400/img-9417.jpg",
+      "sha256": "97363ab6bc7cff2aa4f2bba0f74c04f5009699087e71dfd2f51e2f51c978cbec"
+    },
+    {
+      "look": "portra400",
+      "source": "img-9549",
+      "lut_sha256": "e69676076028331a5734e8680da37ef820af2d6740586498326f0a93fb5dc3ca",
+      "output": "examples/rendered/portra400/img-9549.jpg",
+      "sha256": "168cecff5e217fb555aa95aed2c5fe5d5090e2a88defaf8a47a5291537973ea3"
+    },
+    {
+      "look": "portra400",
+      "source": "img-9557",
+      "lut_sha256": "e69676076028331a5734e8680da37ef820af2d6740586498326f0a93fb5dc3ca",
+      "output": "examples/rendered/portra400/img-9557.jpg",
+      "sha256": "9e9afef0afa3c1bdea5f02797a379898be1a6c8129fba3182f797ca7974f324a"
+    },
+    {
+      "look": "portra400plus",
+      "source": "img-9059",
+      "lut_sha256": "141a2050161b85ece3bbf791b84ae1a62d6649fd47e12d956b3bc899d73985dd",
+      "output": "examples/rendered/portra400plus/img-9059.jpg",
+      "sha256": "20c6dcf15c43b771bb29b1ce9482a19bb281ce015b2eae73e607d0e83b3d3917"
+    },
+    {
+      "look": "portra400plus",
+      "source": "img-9367",
+      "lut_sha256": "141a2050161b85ece3bbf791b84ae1a62d6649fd47e12d956b3bc899d73985dd",
+      "output": "examples/rendered/portra400plus/img-9367.jpg",
+      "sha256": "804dbbebffa958a0f6688ee4418635d69693a52c32225bbc34aa43d99aa68506"
+    },
+    {
+      "look": "portra400plus",
+      "source": "img-9554",
+      "lut_sha256": "141a2050161b85ece3bbf791b84ae1a62d6649fd47e12d956b3bc899d73985dd",
+      "output": "examples/rendered/portra400plus/img-9554.jpg",
+      "sha256": "9bcb46334a9cc8ae7a0bf7691ba636edc9538198efac167a703016c4460c09e1"
+    },
+    {
+      "look": "portra400plus",
+      "source": "img-8982",
+      "lut_sha256": "141a2050161b85ece3bbf791b84ae1a62d6649fd47e12d956b3bc899d73985dd",
+      "output": "examples/rendered/portra400plus/img-8982.jpg",
+      "sha256": "4eb81610da1d29f3bf6dae21854e2c2197a54a3684c3d33750d92d57af1c4dbc"
+    },
+    {
+      "look": "portra400plus",
+      "source": "img-9417",
+      "lut_sha256": "141a2050161b85ece3bbf791b84ae1a62d6649fd47e12d956b3bc899d73985dd",
+      "output": "examples/rendered/portra400plus/img-9417.jpg",
+      "sha256": "52a2debcbf9b342c74766fa6357955c7ff323ece67dd0db940c536bca297010b"
+    },
+    {
+      "look": "portra400plus",
+      "source": "img-9549",
+      "lut_sha256": "141a2050161b85ece3bbf791b84ae1a62d6649fd47e12d956b3bc899d73985dd",
+      "output": "examples/rendered/portra400plus/img-9549.jpg",
+      "sha256": "4762d2a972d86ee9c8e142660f53af8760cbe2d537bb7bca5764553979fcb5b5"
+    },
+    {
+      "look": "portra400plus",
+      "source": "img-9557",
+      "lut_sha256": "141a2050161b85ece3bbf791b84ae1a62d6649fd47e12d956b3bc899d73985dd",
+      "output": "examples/rendered/portra400plus/img-9557.jpg",
+      "sha256": "be9c2363826cf28cfe65f5c0bb3db779db3855cc52f81917ec1d77c97ae1e0c2"
+    },
+    {
+      "look": "gold200",
+      "source": "img-9059",
+      "lut_sha256": "5bad116d631afd6b4fe51118a5d031bd3661219ef7d5277a6c274008fc81b024",
+      "output": "examples/rendered/gold200/img-9059.jpg",
+      "sha256": "d935671faf3f9d92167c8b2146f4f43c2b2cb458a72b281c9ebdf733a450e92a"
+    },
+    {
+      "look": "gold200",
+      "source": "img-9367",
+      "lut_sha256": "5bad116d631afd6b4fe51118a5d031bd3661219ef7d5277a6c274008fc81b024",
+      "output": "examples/rendered/gold200/img-9367.jpg",
+      "sha256": "2f65a3aeaa71f78ec112f3e973c054008fb10d600fe81760f2b3296c49cf4c33"
+    },
+    {
+      "look": "gold200",
+      "source": "img-9554",
+      "lut_sha256": "5bad116d631afd6b4fe51118a5d031bd3661219ef7d5277a6c274008fc81b024",
+      "output": "examples/rendered/gold200/img-9554.jpg",
+      "sha256": "02133ee11f38ed4bdbe4124342c1f48984fa8dc1d5d1b54116137752a4105ad9"
+    },
+    {
+      "look": "gold200",
+      "source": "img-8982",
+      "lut_sha256": "5bad116d631afd6b4fe51118a5d031bd3661219ef7d5277a6c274008fc81b024",
+      "output": "examples/rendered/gold200/img-8982.jpg",
+      "sha256": "2b72ceeb0f0b38f9fe1c1b7157bdade687502181105bc249c7cb7dbcf11544ba"
+    },
+    {
+      "look": "gold200",
+      "source": "img-9417",
+      "lut_sha256": "5bad116d631afd6b4fe51118a5d031bd3661219ef7d5277a6c274008fc81b024",
+      "output": "examples/rendered/gold200/img-9417.jpg",
+      "sha256": "0674b46d326ab567ea7957330702b11aa38b822b6e9ca4395af4c309ba56d7ae"
+    },
+    {
+      "look": "gold200",
+      "source": "img-9549",
+      "lut_sha256": "5bad116d631afd6b4fe51118a5d031bd3661219ef7d5277a6c274008fc81b024",
+      "output": "examples/rendered/gold200/img-9549.jpg",
+      "sha256": "af78fdf0065bcf91f546eaae012374d4c14956d422ad9359897545b0ae10c3f9"
+    },
+    {
+      "look": "gold200",
+      "source": "img-9557",
+      "lut_sha256": "5bad116d631afd6b4fe51118a5d031bd3661219ef7d5277a6c274008fc81b024",
+      "output": "examples/rendered/gold200/img-9557.jpg",
+      "sha256": "5d80be025b0d20765d1cfa4ecc408434c480f0ad314f2e10bdc37ec8160abdba"
+    },
+    {
+      "look": "gold200plus",
+      "source": "img-9059",
+      "lut_sha256": "0ff5d7abe074c92f6e110cda702603136199f273f7872792135a78f02b73da65",
+      "output": "examples/rendered/gold200plus/img-9059.jpg",
+      "sha256": "a9bd631f7cdbd9a3f53356c383b066d433523aedb8a820356ffc2d10b76fe208"
+    },
+    {
+      "look": "gold200plus",
+      "source": "img-9367",
+      "lut_sha256": "0ff5d7abe074c92f6e110cda702603136199f273f7872792135a78f02b73da65",
+      "output": "examples/rendered/gold200plus/img-9367.jpg",
+      "sha256": "8267275d78ca550c9d39d6fc6d77af1f8fc790e060032632727ea7eb58138afa"
+    },
+    {
+      "look": "gold200plus",
+      "source": "img-9554",
+      "lut_sha256": "0ff5d7abe074c92f6e110cda702603136199f273f7872792135a78f02b73da65",
+      "output": "examples/rendered/gold200plus/img-9554.jpg",
+      "sha256": "470b24c0ddd3caf6eaef417578d42519c3549e89469db7d511bfd4adabfed490"
+    },
+    {
+      "look": "gold200plus",
+      "source": "img-8982",
+      "lut_sha256": "0ff5d7abe074c92f6e110cda702603136199f273f7872792135a78f02b73da65",
+      "output": "examples/rendered/gold200plus/img-8982.jpg",
+      "sha256": "2b5453571aa7386344adf45b75e0f5247cfbeb2988a973523d4fe71d842b80cd"
+    },
+    {
+      "look": "gold200plus",
+      "source": "img-9417",
+      "lut_sha256": "0ff5d7abe074c92f6e110cda702603136199f273f7872792135a78f02b73da65",
+      "output": "examples/rendered/gold200plus/img-9417.jpg",
+      "sha256": "121a66bd213a4a787c3e2a1bf024557c9a15bfe7076a23d8bb07711c1f2d128a"
+    },
+    {
+      "look": "gold200plus",
+      "source": "img-9549",
+      "lut_sha256": "0ff5d7abe074c92f6e110cda702603136199f273f7872792135a78f02b73da65",
+      "output": "examples/rendered/gold200plus/img-9549.jpg",
+      "sha256": "59296a3e07a5f6c744adf02abfc21580e7001d35540b31a318bbe25b869c8453"
+    },
+    {
+      "look": "gold200plus",
+      "source": "img-9557",
+      "lut_sha256": "0ff5d7abe074c92f6e110cda702603136199f273f7872792135a78f02b73da65",
+      "output": "examples/rendered/gold200plus/img-9557.jpg",
+      "sha256": "0374ab6e78dd110bdfd346f317da4c1114a2975d370cb8bb408e46a75e16b712"
+    },
+    {
+      "look": "ektar100",
+      "source": "img-9059",
+      "lut_sha256": "2adbdd8160f45f49bc7cd40c493eed0bc893a561326836b2264821b2ebaa6a1c",
+      "output": "examples/rendered/ektar100/img-9059.jpg",
+      "sha256": "319ff4a00c8e6dbce4bc32a243acdd8243f15ec240ecb038adcfc6cc20640194"
+    },
+    {
+      "look": "ektar100",
+      "source": "img-9367",
+      "lut_sha256": "2adbdd8160f45f49bc7cd40c493eed0bc893a561326836b2264821b2ebaa6a1c",
+      "output": "examples/rendered/ektar100/img-9367.jpg",
+      "sha256": "ad6299a9f8631e6c1629baeeb64c6534fc9f6884240e4705a15582c7832ce832"
+    },
+    {
+      "look": "ektar100",
+      "source": "img-9554",
+      "lut_sha256": "2adbdd8160f45f49bc7cd40c493eed0bc893a561326836b2264821b2ebaa6a1c",
+      "output": "examples/rendered/ektar100/img-9554.jpg",
+      "sha256": "03090829002b4105a40c88c6d0d4fe5713410c64ec2468e8f62c4a2fe18e818e"
+    },
+    {
+      "look": "ektar100",
+      "source": "img-8982",
+      "lut_sha256": "2adbdd8160f45f49bc7cd40c493eed0bc893a561326836b2264821b2ebaa6a1c",
+      "output": "examples/rendered/ektar100/img-8982.jpg",
+      "sha256": "4de608aa56a27ca2f122b0b26cc117e9fb46ef6949e94b3584a5982990e71130"
+    },
+    {
+      "look": "ektar100",
+      "source": "img-9417",
+      "lut_sha256": "2adbdd8160f45f49bc7cd40c493eed0bc893a561326836b2264821b2ebaa6a1c",
+      "output": "examples/rendered/ektar100/img-9417.jpg",
+      "sha256": "e4ebfd5f8b3fee2fb1a612edf84c92a0343e565cf02064e52c6b30d50f075986"
+    },
+    {
+      "look": "ektar100",
+      "source": "img-9549",
+      "lut_sha256": "2adbdd8160f45f49bc7cd40c493eed0bc893a561326836b2264821b2ebaa6a1c",
+      "output": "examples/rendered/ektar100/img-9549.jpg",
+      "sha256": "fbbdb4d9b7cb8bf548ed32d772db2e9251b781d758a419434b9ece62df45709d"
+    },
+    {
+      "look": "ektar100",
+      "source": "img-9557",
+      "lut_sha256": "2adbdd8160f45f49bc7cd40c493eed0bc893a561326836b2264821b2ebaa6a1c",
+      "output": "examples/rendered/ektar100/img-9557.jpg",
+      "sha256": "1a53215c576e7a38f6d404f66591469b8b5fcc7e77e200effe6ce9d16e0da000"
+    },
+    {
+      "look": "ektar100plus",
+      "source": "img-9059",
+      "lut_sha256": "c2051da793caaf7519cf02a015a80007d4857357101d2fc5d8eaf3a0520dda98",
+      "output": "examples/rendered/ektar100plus/img-9059.jpg",
+      "sha256": "77f9160f7a425a954217a0189e63e9180c97bedd0d2b9793e613686fcb3142d8"
+    },
+    {
+      "look": "ektar100plus",
+      "source": "img-9367",
+      "lut_sha256": "c2051da793caaf7519cf02a015a80007d4857357101d2fc5d8eaf3a0520dda98",
+      "output": "examples/rendered/ektar100plus/img-9367.jpg",
+      "sha256": "76ad4969ccd427f3424bd74cec582e003dc106ff085d021e2522547e26b1f515"
+    },
+    {
+      "look": "ektar100plus",
+      "source": "img-9554",
+      "lut_sha256": "c2051da793caaf7519cf02a015a80007d4857357101d2fc5d8eaf3a0520dda98",
+      "output": "examples/rendered/ektar100plus/img-9554.jpg",
+      "sha256": "172f90fa7d41c7003ae73449bdb6f6452f83b85d42ecadeef12190cb0d21bff3"
+    },
+    {
+      "look": "ektar100plus",
+      "source": "img-8982",
+      "lut_sha256": "c2051da793caaf7519cf02a015a80007d4857357101d2fc5d8eaf3a0520dda98",
+      "output": "examples/rendered/ektar100plus/img-8982.jpg",
+      "sha256": "d7a1b159dcb503782c0cd280c8ec5da12b6fadf1d2395775fb723097c69686e4"
+    },
+    {
+      "look": "ektar100plus",
+      "source": "img-9417",
+      "lut_sha256": "c2051da793caaf7519cf02a015a80007d4857357101d2fc5d8eaf3a0520dda98",
+      "output": "examples/rendered/ektar100plus/img-9417.jpg",
+      "sha256": "2e79f67747a697a29866a147f9b04bf4cc43330df046369aba202f9f5f67c7ef"
+    },
+    {
+      "look": "ektar100plus",
+      "source": "img-9549",
+      "lut_sha256": "c2051da793caaf7519cf02a015a80007d4857357101d2fc5d8eaf3a0520dda98",
+      "output": "examples/rendered/ektar100plus/img-9549.jpg",
+      "sha256": "4cea342d195ec5f9953ca1e79054e93addcb50a958bfb04dde044464ac03e6a9"
+    },
+    {
+      "look": "ektar100plus",
+      "source": "img-9557",
+      "lut_sha256": "c2051da793caaf7519cf02a015a80007d4857357101d2fc5d8eaf3a0520dda98",
+      "output": "examples/rendered/ektar100plus/img-9557.jpg",
+      "sha256": "97c9e374058fcf5b40ef579c8b2190f970834ff42689c0babd9431f4abb7b900"
+    },
+    {
+      "look": "pro400h",
+      "source": "img-9059",
+      "lut_sha256": "bcf92e39a883adf5f834f6823568c283f0f815de015b903e24330514a272440e",
+      "output": "examples/rendered/pro400h/img-9059.jpg",
+      "sha256": "544f108e9d6be16a1a1426501b52532ed8726491e9ab5b1ba3eae8c68accce67"
+    },
+    {
+      "look": "pro400h",
+      "source": "img-9367",
+      "lut_sha256": "bcf92e39a883adf5f834f6823568c283f0f815de015b903e24330514a272440e",
+      "output": "examples/rendered/pro400h/img-9367.jpg",
+      "sha256": "46af10ad04cce412ffd966ec5059fe29414c61b548f263bffdd10c2a87bb5855"
+    },
+    {
+      "look": "pro400h",
+      "source": "img-9554",
+      "lut_sha256": "bcf92e39a883adf5f834f6823568c283f0f815de015b903e24330514a272440e",
+      "output": "examples/rendered/pro400h/img-9554.jpg",
+      "sha256": "a0370a45d32258ba539f1d25b461d0c6ee3ccca93b084ca453c6d81a5191a434"
+    },
+    {
+      "look": "pro400h",
+      "source": "img-8982",
+      "lut_sha256": "bcf92e39a883adf5f834f6823568c283f0f815de015b903e24330514a272440e",
+      "output": "examples/rendered/pro400h/img-8982.jpg",
+      "sha256": "6a86d22fe573343b88327a7479ec8b15229c0bc350ada7feb79b2e4187466eaf"
+    },
+    {
+      "look": "pro400h",
+      "source": "img-9417",
+      "lut_sha256": "bcf92e39a883adf5f834f6823568c283f0f815de015b903e24330514a272440e",
+      "output": "examples/rendered/pro400h/img-9417.jpg",
+      "sha256": "29982a74ff92c4fe739bce846b2eeff6ba0dfb473e2b26367b8226ea3417bed2"
+    },
+    {
+      "look": "pro400h",
+      "source": "img-9549",
+      "lut_sha256": "bcf92e39a883adf5f834f6823568c283f0f815de015b903e24330514a272440e",
+      "output": "examples/rendered/pro400h/img-9549.jpg",
+      "sha256": "b248ec37f5d4bd465e935ade6b11af7f8375aa8a33171aea25e17707d197b0fb"
+    },
+    {
+      "look": "pro400h",
+      "source": "img-9557",
+      "lut_sha256": "bcf92e39a883adf5f834f6823568c283f0f815de015b903e24330514a272440e",
+      "output": "examples/rendered/pro400h/img-9557.jpg",
+      "sha256": "f0c77e64303d88f4c9410730ac34ace7bc529e8a70a23e911d46f5eea8105719"
+    },
+    {
+      "look": "pro400hplus",
+      "source": "img-9059",
+      "lut_sha256": "3b96783871f1ce53ee10e92c1a2fb0a0782ab4f6b48adb386513d764c2116d1d",
+      "output": "examples/rendered/pro400hplus/img-9059.jpg",
+      "sha256": "c4b72ed419199ec181a8f24f4ec7ad9f4b12776a8016c71e30779f6f4a0b68ba"
+    },
+    {
+      "look": "pro400hplus",
+      "source": "img-9367",
+      "lut_sha256": "3b96783871f1ce53ee10e92c1a2fb0a0782ab4f6b48adb386513d764c2116d1d",
+      "output": "examples/rendered/pro400hplus/img-9367.jpg",
+      "sha256": "2ad398d909bd00a0797f326661b52eb164952b3983488366a009afe53c2a0050"
+    },
+    {
+      "look": "pro400hplus",
+      "source": "img-9554",
+      "lut_sha256": "3b96783871f1ce53ee10e92c1a2fb0a0782ab4f6b48adb386513d764c2116d1d",
+      "output": "examples/rendered/pro400hplus/img-9554.jpg",
+      "sha256": "e3c88b99b94b5512cb00664d25391447db2b2639ce803f10ea7d6ce7a95a0905"
+    },
+    {
+      "look": "pro400hplus",
+      "source": "img-8982",
+      "lut_sha256": "3b96783871f1ce53ee10e92c1a2fb0a0782ab4f6b48adb386513d764c2116d1d",
+      "output": "examples/rendered/pro400hplus/img-8982.jpg",
+      "sha256": "8f82f3c071c46f6501348be258145ecbcc5974d82fe05fd9a6c7391d44680d25"
+    },
+    {
+      "look": "pro400hplus",
+      "source": "img-9417",
+      "lut_sha256": "3b96783871f1ce53ee10e92c1a2fb0a0782ab4f6b48adb386513d764c2116d1d",
+      "output": "examples/rendered/pro400hplus/img-9417.jpg",
+      "sha256": "235c7309a799677b468bd3bdd30eb6fff1fe6c056f343f9291d8103ddfdaccf3"
+    },
+    {
+      "look": "pro400hplus",
+      "source": "img-9549",
+      "lut_sha256": "3b96783871f1ce53ee10e92c1a2fb0a0782ab4f6b48adb386513d764c2116d1d",
+      "output": "examples/rendered/pro400hplus/img-9549.jpg",
+      "sha256": "e8a4e5276423d314fad14f8ce16cb5cf2c35ee3de8189d001e880da53fc8b95d"
+    },
+    {
+      "look": "pro400hplus",
+      "source": "img-9557",
+      "lut_sha256": "3b96783871f1ce53ee10e92c1a2fb0a0782ab4f6b48adb386513d764c2116d1d",
+      "output": "examples/rendered/pro400hplus/img-9557.jpg",
+      "sha256": "ab73618880528cb1ffd5902fc353940448f9a09b9d24c182bf7685dd8a724172"
+    },
+    {
+      "look": "trix400",
+      "source": "img-9059",
+      "lut_sha256": "a5050dc6b66e640c9c5e3dd1c5c476e086e76ff46a2815f2358583587e115b86",
+      "output": "examples/rendered/trix400/img-9059.jpg",
+      "sha256": "c5c9bafb08351686c4ea6cec5e3b230604eb6050c03c8bcdaa64e35253cd3574"
+    },
+    {
+      "look": "trix400",
+      "source": "img-9367",
+      "lut_sha256": "a5050dc6b66e640c9c5e3dd1c5c476e086e76ff46a2815f2358583587e115b86",
+      "output": "examples/rendered/trix400/img-9367.jpg",
+      "sha256": "24b22ad2b6565f2dc823a3173592e236925c70a0076e207f6c0497ba7b230f9a"
+    },
+    {
+      "look": "trix400",
+      "source": "img-9554",
+      "lut_sha256": "a5050dc6b66e640c9c5e3dd1c5c476e086e76ff46a2815f2358583587e115b86",
+      "output": "examples/rendered/trix400/img-9554.jpg",
+      "sha256": "73c40136c29b40c8b1b5923c55e49d41c36f49b508dea70df406a62bf8384740"
+    },
+    {
+      "look": "trix400",
+      "source": "img-8982",
+      "lut_sha256": "a5050dc6b66e640c9c5e3dd1c5c476e086e76ff46a2815f2358583587e115b86",
+      "output": "examples/rendered/trix400/img-8982.jpg",
+      "sha256": "138da0ca33921602e1510db03d3a5ff28f406dd759ee05c807ee95947253dcee"
+    },
+    {
+      "look": "trix400",
+      "source": "img-9417",
+      "lut_sha256": "a5050dc6b66e640c9c5e3dd1c5c476e086e76ff46a2815f2358583587e115b86",
+      "output": "examples/rendered/trix400/img-9417.jpg",
+      "sha256": "cb0a83640848530b13036f97adf478954645c6804fbda6d935ee5b555e1a94fb"
+    },
+    {
+      "look": "trix400",
+      "source": "img-9549",
+      "lut_sha256": "a5050dc6b66e640c9c5e3dd1c5c476e086e76ff46a2815f2358583587e115b86",
+      "output": "examples/rendered/trix400/img-9549.jpg",
+      "sha256": "c7162c490b2241920b4a099ffaa92684846aa6f2485e8168526ccc85c1a84fae"
+    },
+    {
+      "look": "trix400",
+      "source": "img-9557",
+      "lut_sha256": "a5050dc6b66e640c9c5e3dd1c5c476e086e76ff46a2815f2358583587e115b86",
+      "output": "examples/rendered/trix400/img-9557.jpg",
+      "sha256": "50b48e2df5a990055f8d543d3da9bb32d60c75b5248fb838af076d58e2c0967f"
+    },
+    {
+      "look": "hp5plus400",
+      "source": "img-9059",
+      "lut_sha256": "26fd9865bb6d052455a427cc18baf562c4401bd5d51bf231c0ff0303053742d8",
+      "output": "examples/rendered/hp5plus400/img-9059.jpg",
+      "sha256": "07379ffc5106d605284e06790fb9f6455d711348cff9e091a6e922c5ffa9b1c1"
+    },
+    {
+      "look": "hp5plus400",
+      "source": "img-9367",
+      "lut_sha256": "26fd9865bb6d052455a427cc18baf562c4401bd5d51bf231c0ff0303053742d8",
+      "output": "examples/rendered/hp5plus400/img-9367.jpg",
+      "sha256": "f368defb90a9e46ff2dcd222b9d9d782c75086a65a23940f554b70ac4430d1af"
+    },
+    {
+      "look": "hp5plus400",
+      "source": "img-9554",
+      "lut_sha256": "26fd9865bb6d052455a427cc18baf562c4401bd5d51bf231c0ff0303053742d8",
+      "output": "examples/rendered/hp5plus400/img-9554.jpg",
+      "sha256": "9e599366fd69bc168fb6e32914cb3d6bcf5c7e9b68e8fc5bf054c85adac50228"
+    },
+    {
+      "look": "hp5plus400",
+      "source": "img-8982",
+      "lut_sha256": "26fd9865bb6d052455a427cc18baf562c4401bd5d51bf231c0ff0303053742d8",
+      "output": "examples/rendered/hp5plus400/img-8982.jpg",
+      "sha256": "e0f0d87bac8658869d2bad6eba76fe6a7aa3ea08bb65caadb24dcf172de6a3a4"
+    },
+    {
+      "look": "hp5plus400",
+      "source": "img-9417",
+      "lut_sha256": "26fd9865bb6d052455a427cc18baf562c4401bd5d51bf231c0ff0303053742d8",
+      "output": "examples/rendered/hp5plus400/img-9417.jpg",
+      "sha256": "89d8e6bb5d79b8ed884c71a101751e8f07f6692a5f43dda77dd753c261ac8647"
+    },
+    {
+      "look": "hp5plus400",
+      "source": "img-9549",
+      "lut_sha256": "26fd9865bb6d052455a427cc18baf562c4401bd5d51bf231c0ff0303053742d8",
+      "output": "examples/rendered/hp5plus400/img-9549.jpg",
+      "sha256": "da30bc867e001f595afa3324601bf030c6dc621281bab3c21a001c95690e0cef"
+    },
+    {
+      "look": "hp5plus400",
+      "source": "img-9557",
+      "lut_sha256": "26fd9865bb6d052455a427cc18baf562c4401bd5d51bf231c0ff0303053742d8",
+      "output": "examples/rendered/hp5plus400/img-9557.jpg",
+      "sha256": "cbf1e7e839674895e59e56004ff04c28623f0bf8230b9648a04bb5c06dcb73c0"
+    },
+    {
+      "look": "hp5plus400plus",
+      "source": "img-9059",
+      "lut_sha256": "ca626a4f90f73f67b9b9902ed69de40ce9f3a2708950a347827adc314bfde616",
+      "output": "examples/rendered/hp5plus400plus/img-9059.jpg",
+      "sha256": "2f45cfdcf318a9cb3939d2f02715d89390a422195f2d0b59b243728f4ae89b20"
+    },
+    {
+      "look": "hp5plus400plus",
+      "source": "img-9367",
+      "lut_sha256": "ca626a4f90f73f67b9b9902ed69de40ce9f3a2708950a347827adc314bfde616",
+      "output": "examples/rendered/hp5plus400plus/img-9367.jpg",
+      "sha256": "ab87168ad000846f11f6dc3742f268b0f966a9dab06b109a042e6c333c4cc1cd"
+    },
+    {
+      "look": "hp5plus400plus",
+      "source": "img-9554",
+      "lut_sha256": "ca626a4f90f73f67b9b9902ed69de40ce9f3a2708950a347827adc314bfde616",
+      "output": "examples/rendered/hp5plus400plus/img-9554.jpg",
+      "sha256": "7bc70abcdec98a14899bacd1318babff649f28de9a2e78b3a7f0784b14f9a6af"
+    },
+    {
+      "look": "hp5plus400plus",
+      "source": "img-8982",
+      "lut_sha256": "ca626a4f90f73f67b9b9902ed69de40ce9f3a2708950a347827adc314bfde616",
+      "output": "examples/rendered/hp5plus400plus/img-8982.jpg",
+      "sha256": "3f734fc35066104e6a59b3dee42d58bee6595d7c677b0bfb04b4ff37300af8f4"
+    },
+    {
+      "look": "hp5plus400plus",
+      "source": "img-9417",
+      "lut_sha256": "ca626a4f90f73f67b9b9902ed69de40ce9f3a2708950a347827adc314bfde616",
+      "output": "examples/rendered/hp5plus400plus/img-9417.jpg",
+      "sha256": "87d37e1c92806a8936f1e6b58104eb8392b64aff3a66aaef7fb17cb7474a20d1"
+    },
+    {
+      "look": "hp5plus400plus",
+      "source": "img-9549",
+      "lut_sha256": "ca626a4f90f73f67b9b9902ed69de40ce9f3a2708950a347827adc314bfde616",
+      "output": "examples/rendered/hp5plus400plus/img-9549.jpg",
+      "sha256": "50f3781116e8ad4f613fdbde351a85755cce34c49111d3a3ec9154d138d55c3f"
+    },
+    {
+      "look": "hp5plus400plus",
+      "source": "img-9557",
+      "lut_sha256": "ca626a4f90f73f67b9b9902ed69de40ce9f3a2708950a347827adc314bfde616",
+      "output": "examples/rendered/hp5plus400plus/img-9557.jpg",
+      "sha256": "14c03e9fff5fcd72d5226da8d1cd1b587f77e1c145c309dc90bbb228785b816f"
+    },
+    {
+      "look": "infraredcolor",
+      "source": "img-9059",
+      "lut_sha256": "2a86ae581c58ffaba1f9e8b9a36accb4d51cb724bcca016814bb147e225f5ec3",
+      "output": "examples/rendered/infraredcolor/img-9059.jpg",
+      "sha256": "591189c5b0f9a3ac1507d49eab6edcf1cf3e1ed862187e49348d273747e04d06"
+    },
+    {
+      "look": "infraredcolor",
+      "source": "img-9367",
+      "lut_sha256": "2a86ae581c58ffaba1f9e8b9a36accb4d51cb724bcca016814bb147e225f5ec3",
+      "output": "examples/rendered/infraredcolor/img-9367.jpg",
+      "sha256": "f254083f5888550feed3ffadeb3aeae76a7a6a72e56403dd76b2511ec7f2a2dd"
+    },
+    {
+      "look": "infraredcolor",
+      "source": "img-9554",
+      "lut_sha256": "2a86ae581c58ffaba1f9e8b9a36accb4d51cb724bcca016814bb147e225f5ec3",
+      "output": "examples/rendered/infraredcolor/img-9554.jpg",
+      "sha256": "42e7c2f70e8abaec4655d524b5c5d3f27cdbe049fd923ae20576ef1dba19e01b"
+    },
+    {
+      "look": "infraredcolor",
+      "source": "img-8982",
+      "lut_sha256": "2a86ae581c58ffaba1f9e8b9a36accb4d51cb724bcca016814bb147e225f5ec3",
+      "output": "examples/rendered/infraredcolor/img-8982.jpg",
+      "sha256": "8ee1fdb5abfb8bc511fb3f1acf1a63c8d9de62a92d470c67bd1be8a8123b65a8"
+    },
+    {
+      "look": "infraredcolor",
+      "source": "img-9417",
+      "lut_sha256": "2a86ae581c58ffaba1f9e8b9a36accb4d51cb724bcca016814bb147e225f5ec3",
+      "output": "examples/rendered/infraredcolor/img-9417.jpg",
+      "sha256": "7e29c5ecdfd3d7bcc70e43ce3cc1aadbd971eebd9a3f01b8f854d1478d71b478"
+    },
+    {
+      "look": "infraredcolor",
+      "source": "img-9549",
+      "lut_sha256": "2a86ae581c58ffaba1f9e8b9a36accb4d51cb724bcca016814bb147e225f5ec3",
+      "output": "examples/rendered/infraredcolor/img-9549.jpg",
+      "sha256": "0ede46b32b089cd1ae86cec0be63c4a50471a1a4fdfb91511a541c8ca80a9cd8"
+    },
+    {
+      "look": "infraredcolor",
+      "source": "img-9557",
+      "lut_sha256": "2a86ae581c58ffaba1f9e8b9a36accb4d51cb724bcca016814bb147e225f5ec3",
+      "output": "examples/rendered/infraredcolor/img-9557.jpg",
+      "sha256": "d099ff9bea41f41d1cb16395c58c2738d5c7ec923d3f40beab7d3a69719f8832"
+    },
+    {
+      "look": "infraredcolorplus",
+      "source": "img-9059",
+      "lut_sha256": "8e744d0c8274d00f581f0ee9baa1619f5d78f98520ca245be1171eb6bdee9063",
+      "output": "examples/rendered/infraredcolorplus/img-9059.jpg",
+      "sha256": "d74343a1c5cffcde368a290fcf3b3b7d4d521ea3878c953a8c2078e0d1e80acc"
+    },
+    {
+      "look": "infraredcolorplus",
+      "source": "img-9367",
+      "lut_sha256": "8e744d0c8274d00f581f0ee9baa1619f5d78f98520ca245be1171eb6bdee9063",
+      "output": "examples/rendered/infraredcolorplus/img-9367.jpg",
+      "sha256": "9d4657711bd49cbed2386fc826673b1234d10257621beaee7d2b0d0ba6847f86"
+    },
+    {
+      "look": "infraredcolorplus",
+      "source": "img-9554",
+      "lut_sha256": "8e744d0c8274d00f581f0ee9baa1619f5d78f98520ca245be1171eb6bdee9063",
+      "output": "examples/rendered/infraredcolorplus/img-9554.jpg",
+      "sha256": "1742a08c108683bce1a51d4e3fd8adf31f084d37c0302dcb71c6ded5755a33a1"
+    },
+    {
+      "look": "infraredcolorplus",
+      "source": "img-8982",
+      "lut_sha256": "8e744d0c8274d00f581f0ee9baa1619f5d78f98520ca245be1171eb6bdee9063",
+      "output": "examples/rendered/infraredcolorplus/img-8982.jpg",
+      "sha256": "93749e560605762f74d08aac0d84fc23484e3ad48a3c105937d3eeabf5b1bcae"
+    },
+    {
+      "look": "infraredcolorplus",
+      "source": "img-9417",
+      "lut_sha256": "8e744d0c8274d00f581f0ee9baa1619f5d78f98520ca245be1171eb6bdee9063",
+      "output": "examples/rendered/infraredcolorplus/img-9417.jpg",
+      "sha256": "f8c1a3d295ed988fb91179536d6b6e90048bf3633d31b8c84596530a9a298e78"
+    },
+    {
+      "look": "infraredcolorplus",
+      "source": "img-9549",
+      "lut_sha256": "8e744d0c8274d00f581f0ee9baa1619f5d78f98520ca245be1171eb6bdee9063",
+      "output": "examples/rendered/infraredcolorplus/img-9549.jpg",
+      "sha256": "fa3fdce2a4768d5ecdd2fa216316e5424aba2bcb196e6a3352786ea3e975cad9"
+    },
+    {
+      "look": "infraredcolorplus",
+      "source": "img-9557",
+      "lut_sha256": "8e744d0c8274d00f581f0ee9baa1619f5d78f98520ca245be1171eb6bdee9063",
+      "output": "examples/rendered/infraredcolorplus/img-9557.jpg",
+      "sha256": "ef6c9089389bbbebcda2005121f168e279722b89fffb4f15942c71062a3f1d98"
+    }
+  ]
+}
