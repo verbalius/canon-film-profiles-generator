@@ -4,14 +4,16 @@ from pathlib import Path
 import hashlib
 import json
 import os
+import sys
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "0.1.0"
+sys.path.insert(0, str(ROOT / "src"))
+from filmprofiles import __version__ as VERSION
 
 
 def package():
-    tag = os.environ.get("RELEASE_TAG", "v" + VERSION)
+    tag = os.environ.get("RELEASE_TAG") or "v" + VERSION
     if tag != "v" + VERSION:
         raise ValueError("Release tag does not match package version")
     manifest = json.loads((ROOT / "research/bake-manifest.json").read_text())
@@ -37,11 +39,11 @@ def package():
     with zipfile.ZipFile(target, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=7) as archive:
         for path in paths:
             name = path.relative_to(ROOT).as_posix()
-            info = zipfile.ZipInfo(prefix + name, date_time=(2026, 11, 12, 0, 0, 0))
+            info = zipfile.ZipInfo(prefix + name, date_time=(2026, 12, 23, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o100644 << 16
             archive.writestr(info, path.read_bytes())
-        info = zipfile.ZipInfo(prefix + "SHA256SUMS", date_time=(2026, 11, 12, 0, 0, 0))
+        info = zipfile.ZipInfo(prefix + "SHA256SUMS", date_time=(2026, 12, 23, 0, 0, 0))
         info.compress_type = zipfile.ZIP_DEFLATED
         info.external_attr = 0o100644 << 16
         archive.writestr(info, checksums.encode())

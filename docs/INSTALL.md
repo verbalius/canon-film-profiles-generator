@@ -10,7 +10,7 @@ The camera has **three User Defined slots**. Keep any three looks on the camera 
 
 ## 1. Get the profiles and Canon's registration app
 
-Download the [current files as a ZIP](https://github.com/verbalius/canon-film-profiles-generator/archive/refs/heads/main.zip), extract it, and leave its `profiles` folder somewhere easy to find.
+Download the ZIP from the [latest release](https://github.com/verbalius/canon-film-profiles-generator/releases/latest), extract it, and leave its `profiles` folder somewhere easy to find.
 
 Install **Canon Picture Style File Registration Tool** once:
 

@@ -13,6 +13,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
+from filmprofiles import __version__
 from filmprofiles.lut import LUT, identity, read_cube, write_cube
 from filmprofiles.pf3 import build_profile, calibrate_identity, parse_profile
 from filmprofiles.adaptation import calibrate_display_shaper, creative_grade, neutral_print_timing
@@ -154,7 +155,7 @@ def build(engine, size=65, only=None):
         # The engine calls this rendering "Graded Print" for slides too, where no print is made.
         medium = "slide film viewed directly, no print stage (engine setting: Graded Print, grade 2)" if reversal else "Graded Print, grade 2"
         write_cube(cube, LUT(item["title"], table), comments=[
-            "Film Profiles for Canon 0.1.0 - manufacturer-data-based film-inspired color and tone",
+            f"Film Profiles for Canon {__version__} - manufacturer-data-based film-inspired color and tone",
             "INPUT / OUTPUT: encoded SDR sRGB IEC61966-2-1, D65, range 0..1. NOT LOG.",
             f"Fixed 5500 K simulated light; {medium}; no auto levels or spatial effects.",
             f"Authored display-input pre-shaper: identity share {item['identity_share']}, black {item['black']}, white {item['white']}.",
@@ -188,7 +189,7 @@ def build(engine, size=65, only=None):
         old = json.loads(manifest.read_text())
         retained = [x for x in old["looks"] if x["id"] not in only]
         records = sorted(retained + records, key=lambda x: [y["id"] for y in LOOKS].index(x["id"]))
-    data = {"version": "0.1.0", "upstream": "https://github.com/DhaliwalX/fotufilm-engine",
+    data = {"version": __version__, "upstream": "https://github.com/DhaliwalX/fotufilm-engine",
             "upstream_commit": ENGINE_COMMIT, "data_license": "CC-BY-SA-4.0",
             "input_contract": "encoded SDR sRGB IEC61966-2-1; Neutral-like rendering; fixed white balance",
             "camera_registration_tested": True, "camera_registration_evidence": "research/camera-registration-evidence.json",

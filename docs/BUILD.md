@@ -117,7 +117,8 @@ the loaded engine and distinct look data for G7 X III model `0x808`.
 
 ## Release
 
-Update the version consistently, run checks, then push an annotated `vX.Y.Z`
+Set the version in `src/filmprofiles/__init__.py`; everything else reads it.
+Run the whole pipeline (the CUBE headers carry the version) and the checks, then push an annotated `vX.Y.Z`
 tag. The workflow checks on Linux before publishing the installation
 ZIP and SHA256SUMS. Download the public ZIP separately, verify its outer and
 inner checksums, file count, link targets and forbidden vendor-file exclusions.

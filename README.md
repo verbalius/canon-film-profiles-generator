@@ -6,7 +6,7 @@
 
 **Camera support:** tested on the **PowerShot G7 X Mark III**. The camera files use Canon's standard PF3 Picture Style format and are not tied to one model, so they should work on any Canon camera that supports PF3. Other models have not been tested, and colours may differ slightly between cameras. PowerShot cameras use the registration tool below; EOS cameras use Canon's **EOS Utility**. See [Canon's list of Picture Style cameras](https://app.ssw.imaging-saas.canon/app/en/pse.html), which covers both the PF2 and PF3 formats.
 
-[**Download the ready-to-use files**](https://github.com/verbalius/canon-film-profiles-generator/archive/refs/heads/main.zip) · [Install instructions](docs/INSTALL.md) · [Validation](docs/VALIDATION.md) · [Model and data sources](docs/FILM_MODELS.md)
+[**Download the ready-to-use files**](https://github.com/verbalius/canon-film-profiles-generator/releases/latest) · [Install instructions](docs/INSTALL.md) · [Validation](docs/VALIDATION.md) · [Model and data sources](docs/FILM_MODELS.md)
 
 **See the examples:** compare every look with Canon Standard, or with another look, on the [**example page**](https://verbalius.github.io/canon-film-profiles-generator/). Offline, open `index.html` from the download.
 
@@ -14,7 +14,7 @@ Earlier versions of five looks passed Canon’s actual parser and its G7 X III m
 
 ## Install without building anything
 
-1. Download and extract the [current files as a ZIP](https://github.com/verbalius/canon-film-profiles-generator/archive/refs/heads/main.zip). There is no packaged release yet. Double-click **index.html** to compare the looks offline, or use the [online page](https://verbalius.github.io/canon-film-profiles-generator/).
+1. Download and extract the ZIP from the [latest release](https://github.com/verbalius/canon-film-profiles-generator/releases/latest). Double-click **index.html** to compare the looks offline, or use the [online page](https://verbalius.github.io/canon-film-profiles-generator/).
 2. Install Canon’s **Picture Style File Registration Tool**: [Mac](https://sg.canon/en/support/0200746802) or [Windows](https://sg.canon/en/support/0200746702).
 3. Connect the camera (these steps are for the G7 X III) over a USB-C data cable in **P** mode. Select the camera, choose a **User Def.** slot, browse to one of the ready-made files in `profiles`, and click **Register**.
 4. Select that User Def. Picture Style on camera. Try RAW + JPEG and fixed white balance for the first comparison.

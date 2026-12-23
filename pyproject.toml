@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "film-profiles-for-canon"
-version = "0.1.0"
+dynamic = ["version"]
 description = "Film-inspired looks as sRGB LUTs and Canon PF3 Picture Styles"
 requires-python = ">=3.11"
 license = "MIT"
@@ -15,6 +15,9 @@ research = ["scipy>=1.15,<2", "colour-science>=0.4.6,<0.5"]
 
 [project.scripts]
 film-profiles = "filmprofiles.cli:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "filmprofiles.__version__"}
 
 [tool.setuptools.packages.find]
 where = ["src"]

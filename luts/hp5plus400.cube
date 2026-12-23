@@ -1,4 +1,4 @@
-# Film Profiles for Canon 0.1.0 - manufacturer-data-based film-inspired color and tone
+# Film Profiles for Canon 1.0.0 - manufacturer-data-based film-inspired color and tone
 # INPUT / OUTPUT: encoded SDR sRGB IEC61966-2-1, D65, range 0..1. NOT LOG.
 # Fixed 5500 K simulated light; Graded Print, grade 2; no auto levels or spatial effects.
 # Authored display-input pre-shaper: identity share 0.3, black 0.02, white 0.96.
