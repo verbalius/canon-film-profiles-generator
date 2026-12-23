@@ -34,8 +34,9 @@ the current looks like this:
 **Used on a real camera:** Portra 400+ and Kodachrome 64+ have been registered
 over USB and used to take photographs on a G7 X Mark III. The camera recorded
 their names in the RAW files; see the [registration evidence](../research/camera-registration-evidence.json).
-This shows that the camera accepts and uses the looks. The registered files may
-be earlier bakes than the current ones.
+This shows that the camera accepts and uses the looks. Those photographs may use
+earlier bakes. The owner has since loaded current files and reports that they
+work on the same camera model; which looks were loaded was not recorded.
 
 **Not yet measured:** how closely the camera's JPEGs match the LUTs, or
 accuracy against a controlled physical-film/scanner reference pair.

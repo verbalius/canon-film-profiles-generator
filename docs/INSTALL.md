@@ -4,7 +4,7 @@ These steps were written for and tested on the PowerShot G7 X Mark III. Other Po
 
 Use the ready-made **`.pf3` profiles** in the release download. No Python, LUT conversion or SD-card preparation is required for the camera installation.
 
-**Camera status:** the PF3 files carry the authored look as a 33³ color table. Canon's offline G7 X Mark III compiler consumes that table. Portra 400+ and Kodachrome 64+ have been [registered and used on a real camera](../research/camera-registration-evidence.json). How closely its JPEGs match the LUTs has not been measured, so the profiles remain experimental. The steps below describe Canon's supported registration workflow.
+**Camera status:** the PF3 files carry the authored look as a 33³ color table. Canon's offline G7 X Mark III compiler consumes that table. Portra 400+ and Kodachrome 64+ have been [registered and used on a real camera](../research/camera-registration-evidence.json). The owner also reports that current files work on the camera. How closely its JPEGs match the LUTs has not been measured, so the profiles remain experimental. The steps below describe Canon's supported registration workflow.
 
 The camera has **three User Defined slots**. Keep any three looks on the camera and swap one later through the same procedure. The `.cube` files are for photo/video editors; select the `.pf3` files when loading the camera.
 

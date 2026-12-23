@@ -30,5 +30,11 @@
     "The RAW records the style's title, not its file hash. The registered files may be earlier bakes than the current ones; both looks have since been re-baked with softer gamut containment and lighter grades.",
     "Only Portra 400+ and Kodachrome 64+ are shown by these files.",
     "Camera JPEG colour has not been measured against the LUTs under controlled conditions."
-  ]
+  ],
+  "owner_report": {
+    "date": "2026-12-23",
+    "statement": "The owner loaded current camera files on a G7 X Mark III and reports that they work.",
+    "looks_recorded": false,
+    "files_or_hashes_recorded": false
+  }
 }
