@@ -22,8 +22,9 @@ SOFTWARE.
 
 This license applies to project-authored source code, documentation and the
 original mathematical identity calibration asset. Film profiles and the LUT/PF3
-looks derived from them are CC BY-SA 4.0; see DATA-LICENSE.md. Photographs have
-the separate licenses recorded in examples/source/CREDITS.md.
+looks derived from them are CC BY-SA 4.0; see DATA-LICENSE.md. The example
+photographs are not licensed for reuse: all rights reserved, see
+examples/source/CREDITS.md.
 
 This project is based on G7X Film Lab, https://github.com/Nielk74/g7x-film-lab,
 and keeps its copyright notice and license above.

@@ -171,10 +171,10 @@ This project is based on [Nielk74/g7x-film-lab](https://github.com/Nielk74/g7x-f
 | [Style Studio format research](https://github.com/LvClFER/Lut-to-Canon-Picture-Style) | Understanding the PF3 container | Independent implementation; nothing vendored |
 | [spektrafilm](https://github.com/andreavolpato/spektrafilm/tree/3bb2c2d2801ff68b92019cf1dbcbb133d60832bc) | Comparison reference model | Not vendored |
 | [Halide 21.0.0](https://github.com/halide/Halide/releases/tag/v21.0.0), numpy, SciPy, Pillow, PyMuPDF | Bake engine build, fitting, datasheet reading | Build and research dependencies |
-| Example photographs (G7 X Mark III RAW) | Before/after comparisons | Developed JPEGs only; [photo credits](examples/source/CREDITS.md) |
+| Example photographs (G7 X Mark III RAW) | Before/after comparisons | Developed JPEGs only, all rights reserved; [photo credits](examples/source/CREDITS.md) |
 
 ## Credits and licenses
 
-Film modeling uses **Fotufilm**, Copyright 2026 MUAStudio Inc., [fotufilm.com](https://fotufilm.com), pinned at `3a789c436716c902654f248166ebb4f580611146`. Film profile data and derived LUT/PF3 assets are **CC BY-SA 4.0**; project code is **MIT** ([license](LICENSE)). The code is based on [Nielk74/g7x-film-lab](https://github.com/Nielk74/g7x-film-lab), Copyright (c) 2026 G7X Film Lab contributors; that notice and the license are kept unchanged. [Data license and modifications](DATA-LICENSE.md) · [Photo credits](examples/source/CREDITS.md).
+Film modeling uses **Fotufilm**, Copyright 2026 MUAStudio Inc., [fotufilm.com](https://fotufilm.com), pinned at `3a789c436716c902654f248166ebb4f580611146`. Film profile data and derived LUT/PF3 assets are **CC BY-SA 4.0**; project code is **MIT** ([license](LICENSE)). The code is based on [Nielk74/g7x-film-lab](https://github.com/Nielk74/g7x-film-lab), Copyright (c) 2026 G7X Film Lab contributors; that notice and the license are kept unchanged. The example photographs are **all rights reserved** and are not covered by either license. [Data license and modifications](DATA-LICENSE.md) · [Photo credits](examples/source/CREDITS.md).
 
 The independent PF3 implementation was informed by the [Style Studio format research](https://github.com/LvClFER/Lut-to-Canon-Picture-Style); its source and profile files are not vendored. This project is not affiliated with Canon, Kodak, Fujifilm, Ilford or Fotufilm.

@@ -19,7 +19,8 @@ complete license is in `licenses/CC-BY-SA-4.0.txt`. The build uses Fotufilm's
 Apache-2.0 engine; its notices are retained in `licenses/`.
 
 Your finished photographs and videos are not placed under this asset license.
-Example photos have their own credits in `examples/source/CREDITS.md`.
+The project's example photos are not covered either: all rights reserved, see
+`examples/source/CREDITS.md`.
 The original mathematical `resources/neutral-calibration.pf3` contains no film
 profile data and is covered by the project's MIT license.
 

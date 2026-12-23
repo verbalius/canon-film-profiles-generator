@@ -7,3 +7,7 @@ Film responses use attributed Fotufilm profiles, based on manufacturer data exce
 Portra 400+ and Kodachrome 64+ have been registered over USB and used on a G7 X Mark III, and the owner reports that current files work on it too. How closely camera JPEGs match the LUTs has not been measured. These are film-inspired renderings, not a measured match to a particular film scan. Canon desktop previews use the file's parametric approximation; camera compilation consumes its full sampled table. Grain and halation are outside a 3D LUT.
 
 The G7 X III stores three User Def. styles at a time. Canon's registration tool is downloaded separately from Canon. No firmware or vendor software is included.
+
+The example photographs are all rights reserved; they are not covered by the MIT or CC BY-SA licenses.
+
+**1.0.1** adds that photo notice. The looks, camera files and colours are the same as in 1.0.0, so there is nothing to register again.

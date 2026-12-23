@@ -1,3 +1,8 @@
+Film Profiles for Canon 1.0.1 (2026-12-23)
+
+- State that the example photographs are all rights reserved. The looks, camera
+  files and colours are the same as in 1.0.0.
+
 Film Profiles for Canon 1.0.0 (2026-12-23)
 
 First release under this name. Based on G7X Film Lab 0.1.0 by Nielk74.

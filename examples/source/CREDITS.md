@@ -11,7 +11,12 @@ hashes: `research/example-sources.json`.
 
 ## Own photographs
 
-Taken by the repository owner; included here as look examples.
+Photographs copyright (c) 2026 verbalius, the repository owner. **All rights
+reserved.** This covers the photographs in `examples/source/`,
+`examples/standard/` and `examples/rendered/`. They are included to show the
+looks and may be viewed and downloaded as part of this project. Any other use,
+such as publishing them elsewhere, needs the owner's permission. The project's
+MIT and CC BY-SA licenses do not apply to them.
 
 <!-- photos:start -->
 - `img-8761.jpg`: Toy café in sunlight (main comparison scene)

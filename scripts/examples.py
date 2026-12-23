@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render licensed photographs through the exact released CUBE files."""
+"""Render the owner's photographs through the exact released CUBE files."""
 from pathlib import Path
 import json
 import hashlib
