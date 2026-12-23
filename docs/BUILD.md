@@ -118,7 +118,7 @@ the loaded engine and distinct look data for G7 X III model `0x808`.
 ## Release
 
 Update the version consistently, run checks, then push an annotated `vX.Y.Z`
-tag. The workflow checks Linux and macOS before publishing the installation
+tag. The workflow checks on Linux before publishing the installation
 ZIP and SHA256SUMS. Download the public ZIP separately, verify its outer and
 inner checksums, file count, link targets and forbidden vendor-file exclusions.
 Physical camera installation is a separate acceptance gate.
