@@ -8,26 +8,20 @@ question; the limits are kept with the results.
 | Independent format/code checks | Passing | CUBE ordering/interpolation, PF3 bounds/checksums, typed fields and exact profile reconstruction |
 | Direct-model holdouts | 8,192 seeded colors per look, plus permutation checks | The 65³ LUT reproduces the specified numeric model and authored finishing; no hidden frame metering or spatial dependence |
 | Neutral and clipping checks | All looks, 8,193-point neutral ramps and every LUT node | Greys rise without flat or reversed steps, no colour is hard-clipped, and black and white looks stay neutral |
-| Canon native parser and G7 X III compiler | All five profiles pass; five distinct compiled color-data tails | Canon can read the intended tables and its model `0x808` implementation consumes the dense look data |
-| Native Canon RAW rendering | All five desktop-preview approximations render; repeat passes stable | The parametric editing fields produce the intended approximate look in Canon's desktop path |
+| Canon native parser and G7 X III compiler | Earlier versions of five looks pass; five distinct compiled color-data tails | Canon can read this file format and its model `0x808` implementation consumes the dense look data |
+| Native Canon RAW rendering | The same five earlier versions render in Canon's desktop path; repeat passes stable | The parametric editing fields produce an approximate look there |
 
-The Kodachrome 64, HP5 Plus and Infrared Color looks and the graded + looks were added after the
-native Canon runs. They pass the format and direct-model checks above, and
-their examples are in the gallery, but the two
-Canon rows do not cover them: their PF3s have not been read by Canon's parser, compiled for the G7 X III or
-rendered by Canon's desktop engine. Kodachrome's stock curves were instead
-[compared with Kodak's E-55 datasheet](../research/kodachrome64-datasheet-check.json).
+**The two Canon rows cover earlier versions, not the released files.** They were
+run on Portra 400, Gold 200, Ektar 100, Pro 400H and Tri-X 400 before those looks
+were given more of the film's own contrast and colour, at sharpness strength 0 and
+with titles starting with "G7X". The current files use the same format and code,
+and pass the format and direct-model checks above, but none has been read by
+Canon's parser, compiled for the G7 X III or rendered by Canon's desktop engine.
+Kodachrome's stock curves were [compared with Kodak's E-55
+datasheet](../research/kodachrome64-datasheet-check.json).
 
-All released PF3s now set camera sharpness strength 5. The Canon native
-parser, compiler and desktop-render receipts for the original five were made
-with sharpness strength 0 and with titles starting with "G7X". The released files
-differ from those only in the sharpness control (`0x1030`) and the title (`0x1002`); their colour tables and parametric fields are
-byte-identical. `validate.py` rebuilds each strength-0 file, checks its hash
-against the receipts, and confirms that no other field differs. The native
-desktop previews therefore show colour as released but not the added sharpening.
-
-The Canon reports were made when the files had short names. Renaming the
-files changed no contents, and the checks match files by hash:
+The Canon reports were made when the files had short names. They map to
+the current looks like this:
 
 | Name in the reports | Current name |
 | --- | --- |
@@ -74,8 +68,8 @@ software behavior, not a photo captured with the profile installed on camera.
 - [Every example linked to its exact LUT hash](../research/example-renders.json).
 
 The reported Delta E values compare software representations of this project's
-look. They are not claimed film-match scores. In the native RAW comparison,
-the parametric Canon desktop approximation has a mean Delta E76 around
+look. They are not claimed film-match scores. In the native RAW comparison of
+the earlier versions, the parametric Canon desktop approximation has a mean Delta E76 around
 0.4–1.9 on the selected landscape. Its random full-gamut holdout error is
 larger; see each `research/camera-fits` report for distribution and extremes.
 

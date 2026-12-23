@@ -26,7 +26,7 @@ For Tri-X, the profile specifies D-76 at 20°C, large-tank agitation at one-minu
 
 ### HP5 Plus
 
-HP5 Plus uses the pinned profile `hp5plus400`. Its provenance records digitised Ilford density records for ILFOTEC HC 1+31 at 20°C with intermittent agitation. The Ilford sheet was not retrieved or compared by this project. Its spectral response differs from the Tri-X profile: at the same display settings, the model renders a saturated red and yellow darker and a saturated blue lighter than Tri-X. The larger input-ramp share (0.55 against 0.40) gives it gentler contrast; that is an authored display choice, not a measured difference between the films.
+HP5 Plus uses the pinned profile `hp5plus400`. Its provenance records digitised Ilford density records for ILFOTEC HC 1+31 at 20°C with intermittent agitation. The Ilford sheet was not retrieved or compared by this project. Its spectral response differs from the Tri-X profile: at the same display settings, the model renders a saturated red and yellow darker and a saturated blue lighter than Tri-X. Both use the same display settings, so the differences between them come from the two profiles.
 
 ### Infrared Color, a creative false-colour stock
 
@@ -42,7 +42,7 @@ Kodachrome 64 uses the pinned profile `kodachrome64`, whose provenance records d
 
 The characteristic-curve graph on printed page 4 of E-55 was read from the PDF's own vector paths and compared with the profile. After reversing the profile's stored records to slide density and fitting one log-exposure offset, all three channels agree within 0.004–0.012 RMS density, and the fitted offsets differ by under 0.001 log exposure. The [datasheet comparison](../research/kodachrome64-datasheet-check.json) is produced by `scripts/check_datasheet.py` from a local copy of the PDF, which is not redistributed. This shows a faithful digitisation of one graph; spectral sensitivity, dye-density curves and inter-layer behaviour were not separately compared, and K-14 inter-image effects are modelled, not published.
 
-The clear base limits slide white: the model's neutral ramp reaches a mean of about 0.93 at the extended exposure coordinate 2 and levels off near 0.955. The encoded white is therefore 0.920, below the other looks. The stock-ramp share of 0.65 is the highest among the measured looks, because slide contrast is part of the stock's identity; it is still an authored display choice. Kodachrome 64+ keeps even more of it and then lifts the midtones (lightness gamma 0.82), so it is not as dark as the bare slide model. Kodachrome cannot be shot or K-14 processed today, so any physical comparison must use existing slides with a known scan.
+The clear base limits slide white: the model's neutral ramp reaches a mean of about 0.93 at the extended exposure coordinate 2 and levels off near 0.955. The encoded white is therefore 0.920, below the other looks. The stock-ramp share is the same as for the other plain looks. Kodachrome 64+ keeps more of it and then lifts the midtones (lightness gamma 0.89), so it is not as dark as the bare slide model. Kodachrome cannot be shot or K-14 processed today, so any physical comparison must use existing slides with a known scan.
 
 
 
@@ -82,22 +82,25 @@ The final settings are:
 
 | Look | Input-ramp share | Stock-ramp share | Encoded black | Encoded white | Timing strength | Creative grade |
 | --- | --- | --- | --- | --- | --- | --- |
-| Kodachrome 64 | 0.35 | 0.65 | 0.015 | 0.920 | 1.00 | no |
+| Kodachrome 64 | 0.30 | 0.70 | 0.015 | 0.920 | 0.50 | no |
 | Kodachrome 64+ | 0.15 | 0.85 | 0.012 | 0.920 | 0.50 | yes |
-| Portra 400 | 0.72 | 0.28 | 0.035 | 0.960 | 1.00 | no |
+| Portra 400 | 0.30 | 0.70 | 0.035 | 0.960 | 0.50 | no |
 | Portra 400+ | 0.20 | 0.80 | 0.030 | 0.960 | 0.35 | yes |
-| Gold 200 | 0.65 | 0.35 | 0.025 | 0.960 | 1.00 | no |
+| Gold 200 | 0.30 | 0.70 | 0.025 | 0.960 | 0.50 | no |
 | Gold 200+ | 0.15 | 0.85 | 0.025 | 0.960 | 0.30 | yes |
-| Ektar 100 | 0.52 | 0.48 | 0.020 | 0.965 | 1.00 | no |
+| Ektar 100 | 0.30 | 0.70 | 0.020 | 0.965 | 0.50 | no |
 | Ektar 100+ | 0.25 | 0.75 | 0.018 | 0.965 | 0.50 | yes |
-| Pro 400H | 0.78 | 0.22 | 0.040 | 0.960 | 1.00 | no |
+| Pro 400H | 0.30 | 0.70 | 0.040 | 0.960 | 0.50 | no |
 | Pro 400H+ | 0.25 | 0.75 | 0.035 | 0.960 | 0.40 | yes |
-| Tri-X 400 | 0.40 | 0.60 | 0.015 | 0.960 | 1.00 | no |
-| HP5 Plus | 0.55 | 0.45 | 0.020 | 0.960 | 1.00 | no |
-| HP5 Plus+ | 0.10 | 0.90 | 0.010 (0.011 after grade) | 0.965 (0.968 after grade) | 1.00 | midtones only |
-| Infrared Color | 0.50 | 0.50 | 0.085 (0.014 after correction) | 0.950 (0.944 after correction) | 1.00 | black point only |
-| Infrared Color+ | 0.20 | 0.80 | 0.085 (0.013 after grade) | 0.955 (0.954 after grade) | 1.00 | yes |
+| Tri-X 400 | 0.30 | 0.70 | 0.015 | 0.960 | 0.50 | no |
+| Tri-X 400+ | 0.10 | 0.90 | 0.010 (0.012 after grade) | 0.965 (0.969 after grade) | 1.00 | midtones only |
+| HP5 Plus | 0.30 | 0.70 | 0.020 | 0.960 | 0.50 | no |
+| HP5 Plus+ | 0.10 | 0.90 | 0.010 (0.012 after grade) | 0.965 (0.969 after grade) | 1.00 | midtones only |
+| Infrared Color | 0.30 | 0.70 | 0.085 (0.014 after correction) | 0.950 (0.944 after correction) | 0.50 | black point only |
+| Infrared Color+ | 0.20 | 0.80 | 0.085 (0.010 after grade) | 0.955 (0.952 after grade) | 1.00 | yes |
 
+
+Every plain look uses the same input-ramp share (0.30) and timing strength (0.50) and has no creative grade, so differences between plain looks come from the film data and each stock's black and white limits, not from tuning each look. The two shared values are still authored: they were chosen to let the stock show clearly without clipping. The + looks keep more of the stock's tone and add a light grade; on the example photos they differ from their plain versions by a mean ΔE76 of about 3 to 5.
 
 These shares combine **neutral tone ramps**. They do not blend the original colour photograph back into the final look. All neutral model ramps are sampled at 4097 internal exposure coordinates over `[0, 2]`; all public CUBEs cover `[0, 1]` with 65 samples per channel.
 
@@ -107,9 +110,9 @@ The final conversion also balances the model's neutral colours and gently contai
 
 First, the native sampling utility converts the model's linear Display P3 output into linear sRGB. It applies the stock's display shoulder to luminance, then reduces colour distance towards the neutral axis as a colour approaches the available sRGB boundary. Compression begins at 80% of that available distance and approaches 98.5% of it. These percentages describe distance to the gamut boundary, not an 80% brightness threshold or a 98.5% output-white setting. This stage preserves the direction of colour away from neutral in linear RGB, together with the mapped luminance; it does not promise constant perceptual hue. It occurs before any channel clipping, so strongly coloured coffee, foliage or lights can retain colour gradation instead of flattening at zero or one channel.
 
-Second, after sRGB encoding, a fixed positive-timing correction subtracts the model's neutral colour bias at the corresponding mean RGB brightness. The bias has zero channel mean, so this correction retains the chosen mean neutral tone while balancing unwanted colour crossover. The lookup comes entirely from the stored gray ramp. It is an authored print/scanner balancing decision, not a new measurement of film chemistry. A second, smaller containment step starts at 90% of the available encoded-RGB colour distance and approaches 99.5%, keeping any colours moved by that correction inside the delivery range.
+Second, after sRGB encoding, a fixed positive-timing correction subtracts the model's neutral colour bias at the corresponding mean RGB brightness. The bias has zero channel mean, so this correction retains the chosen mean neutral tone while reducing colour crossover. The lookup comes entirely from the stored gray ramp. It is an authored print/scanner balancing decision, not a new measurement of film chemistry. A second, smaller containment step starts at 90% of the available encoded-RGB colour distance and approaches 99.5%, keeping any colours moved by that correction inside the delivery range.
 
-Timing strength scales this correction: 1 removes the whole neutral bias, as in every look without a +. The + looks use 0.30–0.50, so part of each stock's own cast stays in the look; HP5 Plus+ and Infrared Color+ use 1 because their model greys are already neutral.
+Timing strength scales this correction: 1 removes the whole neutral bias. The plain looks use 0.50 and the colour + looks 0.30–0.50, so part of each stock's own cast stays in the look. It makes no visible difference to the black and white and infrared looks, whose model greys are already neutral.
 
 ### Creative grade
 
@@ -140,10 +143,10 @@ These are qualitative checks against the model and manufacturer descriptions, no
 | Portra 400 | Plausible skin across brightness levels, neutral fabric, visible shadow gradation and controlled colour intensity. Kodak identifies portrait skin and colour saturation as strengths. | Orange-red skin or crushed clothing caused by repeated tone mapping; forcing every scene into a faded pastel palette. |
 | Gold 200 | Lively daylight colours and useful separation of warm reds, wood and skin. Kodak's sheet describes a daylight/flash material with substantial colour saturation. | A blanket yellow cast presented as a physical stock measurement, or merging warm colours into one orange. |
 | Ektar 100 | Greater colour intensity where the model produces it, while retaining distinctions in red objects, foliage and blue skies. Kodak positions it for vivid nature, travel and product work. | Extra saturation that simply clips the most colourful objects, or sharpening effects attributed to a pointwise LUT. |
-| Pro 400H | Neutral grays, continuous skin gradation and controlled shadow colour. Fujifilm specifically describes these properties. | A mandatory green cast, washed-out highlights or milky shadows used as a substitute for the stock response. |
+| Pro 400H | Near-neutral midtones, continuous skin gradation and controlled shadow colour. Fujifilm specifically describes these properties. | A mandatory green cast, washed-out highlights or milky shadows used as a substitute for the stock response. |
 | Tri-X 400 | The declared D-76 response, panchromatic colour-to-brightness relationships and distinct dark and bright tones under the chosen positive conversion. | Treating every Tri-X image as pushed, heavily crushed or grainy; grain and adjacency are absent from these LUTs. |
 | Kodachrome 64 | Dense midtones, deep shadows and saturated but separated reds, with highlights that stop at the clear film base. Kodak describes natural reproduction of subtle colour. | Treating slide contrast as a free saturation boost, or lifting whites above what the clear base transmits. |
-| HP5 Plus | Neutral black and white with open midtones and its own colour-to-brightness relationships. | Making it a copy of Tri-X, or adding contrast and calling it pushed. |
+| HP5 Plus | Neutral black and white with its own colour-to-brightness relationships. | Making it a copy of Tri-X, or adding contrast and calling it pushed. |
 | Infrared Color | Red foliage, teal blues and neutral greys with solid blacks. | Claiming true infrared capture, or presenting it as a measured Aerochrome match. |
 
 Kodak's [Portra product description](https://www.kodakprofessional.com/photographers/film/color/kodak-professional-portra-400-film/516) and [2017 colour-negative film brochure](https://business.kodakmoments.com/sites/default/files/files/products/KODAK_PROFESSIONAL_Color_Negative_Film_Brochure_English_2017.pdf) provide qualitative context and credited photographic examples. They show different photographic and finishing choices, not a universal pixel target. The brochure images were viewed as references and are not redistributed in this repository. Gold, Ektar, Pro 400H and Tri-X constraints above come from their manufacturer sheets linked below. No colour offset, contrast amount or pastel treatment was fitted to a brochure scan.

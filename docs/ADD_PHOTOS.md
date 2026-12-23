@@ -14,6 +14,8 @@ Use sRGB, full size and the highest JPEG quality (16-bit TIFF also works). Keep
 every other setting the same for both: white balance, brightness, sharpness and
 lens corrections, with Auto Lighting Optimizer off. If a photo is too dark,
 raise its brightness in DPP for both exports.
+Check the sharpness again after changing the Picture Style: it can differ between
+Neutral and Standard, and a softer Neutral makes every look seem blurred.
 
 Do not export the looks themselves from DPP. It shows only an approximation of
 them; the script applies the exact LUTs.

@@ -16,20 +16,21 @@ FOTUFILM = "https://github.com/DhaliwalX/fotufilm-engine/tree/3a789c436716c90265
 
 
 SUMMARY = {
-    "portra400": "Soft contrast, natural warm skin and gentle colour.",
-    "gold200": "Warm, lively daylight colour with a golden lean.",
+    "portra400": "Film contrast with natural skin and near-neutral greys.",
+    "gold200": "Lively daylight colour with slightly warm highlights.",
     "ektar100": "Vivid, saturated colour and higher contrast.",
-    "pro400h": "Neutral greys, airy tones and gentle shadow colour.",
+    "pro400h": "Moderate colour with cool shadows and slightly warm highlights.",
     "trix400": "Black and white with classic film tone.",
-    "hp5plus400": "Black and white, softer than Tri-X, with darker reds and lighter blues.",
+    "hp5plus400": "Black and white with darker reds and lighter blues than Tri-X.",
     "infraredcolor": "False colour: foliage turns red and blues turn teal. Worked out from visible light, not real infrared.",
-    "hp5plus400plus": "Graded: punchier black and white with deeper blacks and brighter highlights.",
-    "infraredcolorplus": "Graded: stronger false colour with vivid red foliage, blue-teal skies and more contrast.",
+    "trix400plus": "Graded: more contrast, with deeper blacks and lifted midtones.",
+    "hp5plus400plus": "Graded: more contrast, with deeper blacks and lifted midtones.",
+    "infraredcolorplus": "Graded: somewhat stronger false colour, with redder foliage and more contrast.",
     "kodachrome64": "Slide-film contrast with deep blacks and saturated reds.",
-    "portra400plus": "Graded: warm, creamy highlights, gentle contrast, natural skin and softened greens.",
-    "gold200plus": "Graded: sunny golden warmth, richer yellows and softer blues.",
-    "ektar100plus": "Graded: Ektar's vivid colour with more contrast, richer reds and blues, and cool shadows.",
-    "pro400hplus": "Graded: airy, bright pastels with cool mint shadows.",
+    "portra400plus": "Graded: warm, creamy highlights, natural skin and softened greens.",
+    "gold200plus": "Graded: light golden warmth with slightly richer yellows.",
+    "ektar100plus": "Graded: slightly richer reds and blues, and cool shadows.",
+    "pro400hplus": "Graded: lighter midtones, softer colour and cooler shadows.",
     "kodachrome64plus": "Graded: brighter, with rich reds, deep blues and warm highlights.",
 }
 
@@ -118,7 +119,7 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:v
 <p class="caption">Drag across the photo or use the arrow keys. “Original” is Canon's default Standard style, rendered by Canon's Digital Photo Professional from the same RAW file. All photos were taken on a G7 X Mark III.</p>
 
 <h2 id="looks">The looks</h2>
-<p>The plain looks stay close to a natural photo. The <strong>+</strong> versions are stronger, with more of the film's contrast and extra colour styling. Each look has a Picture Style for the camera (<code>.PF3</code>) and a LUT for photo and video editors (<code>.cube</code>). The camera holds three at a time: see the <a href="@@REPO@@/blob/main/docs/INSTALL.md">installation guide</a>.</p>
+<p>The plain looks use the same film settings for every stock, with no extra colour styling. The <strong>+</strong> versions go a small step further, with a little more of the film's contrast and light styling. Each look has a Picture Style for the camera (<code>.PF3</code>) and a LUT for photo and video editors (<code>.cube</code>). The camera holds three at a time: see the <a href="@@REPO@@/blob/main/docs/INSTALL.md">installation guide</a>.</p>
 <div class="grid">@@CARDS@@</div>
 
 <h2 id="how">How it was made</h2>

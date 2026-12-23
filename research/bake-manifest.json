@@ -13,9 +13,10 @@
       "name": "Kodachrome 64",
       "title": "Kodachrome 64",
       "filename": "Kodachrome-64.PF3",
-      "identity_share": 0.35,
+      "identity_share": 0.3,
       "black": 0.015,
       "white": 0.92,
+      "timing_strength": 0.5,
       "sharpness": 5,
       "native_canon_validated": false,
       "extra_comments": [
@@ -23,14 +24,14 @@
       ],
       "cube": "luts/kodachrome64.cube",
       "cube_size": 65,
-      "cube_sha256": "e39ee930e24c3def9933cad5bc0f6a1edc47a51244fcc67fbf1ce37c52b4df45",
+      "cube_sha256": "763ef334bf555c25093bff0b97b9cc432d3b3d77bcf9d95fdf3760ed9b0727ef",
       "pf3": "profiles/Kodachrome-64.PF3",
       "pf3_size": 434511,
-      "pf3_sha256": "a3f8fa5e03a219ebfa292e483e09120acfe7f8d7f1da3bb5c98684a3b96251b1",
+      "pf3_sha256": "77b023befca44108774427bbbf945d51be7cde4b3cec70d6a574af04ed1a0ceb",
       "pf3_grid": 33,
       "pf3_channel_bits": 12,
       "display_shaper": "research/shapers/kodachrome64.json",
-      "pf3_table_sha256": "59e785f050a274e8a0317d64d1e91e83330a8c9bbd6ee599e4e7ea92f7dc63b2",
+      "pf3_table_sha256": "0228f60bc6d9c827420383e8fd8ad4576d0b62fcd94d6cd0505da2baf0b160fb",
       "model": {
         "auto_levels": false,
         "coupler_scale": 1,
@@ -48,7 +49,7 @@
         "pixels": 274625,
         "scene_kelvin": 5500,
         "screen_grade": 2,
-        "seconds": 0.2653549909591675,
+        "seconds": 0.24093902111053467,
         "spatial_effects": false,
         "stock": "kodachrome64",
         "working": "linear Rec.2020"
@@ -69,29 +70,29 @@
       "sharpness": 5,
       "native_canon_validated": false,
       "grade": {
-        "midtones": 0.82,
-        "saturation": 1.15,
+        "midtones": 0.89,
+        "saturation": 1.09,
         "hues": [
           [
             30,
             25,
-            1.2,
+            1.12,
             0
           ],
           [
             260,
             30,
-            1.15,
-            -5
+            1.09,
+            -3
           ]
         ],
         "highlights": [
-          0.004,
-          0.012
+          0.0024,
+          0.0072
         ],
         "shadows": [
-          -0.003,
-          -0.006
+          -0.0018,
+          -0.0036
         ]
       },
       "extra_comments": [
@@ -99,14 +100,14 @@
       ],
       "cube": "luts/kodachrome64plus.cube",
       "cube_size": 65,
-      "cube_sha256": "2380f5fa040fafc1f907ad732a40233b905b1e79aaa691c6bd651f3ad4b4e61d",
+      "cube_sha256": "7394b5a508c3fd8f5e5b661ff7399cf9a53e0c49c7fff9f549981f5353689434",
       "pf3": "profiles/Kodachrome-64+.PF3",
       "pf3_size": 434511,
-      "pf3_sha256": "109a4b5cd017ac5f6bf75dbc7b23e800de11a0c9ae177d3bcd4b29d0229c07af",
+      "pf3_sha256": "d5ed849ac02a9da35b8c46ec7d32bc7999b27d7c690249303174023de79eea6a",
       "pf3_grid": 33,
       "pf3_channel_bits": 12,
       "display_shaper": "research/shapers/kodachrome64plus.json",
-      "pf3_table_sha256": "92194e9532290c2a79b9cbf3a590740536a4ce00a98fe02352b395f082708194",
+      "pf3_table_sha256": "9e8b08bcd1793884afdf74bc56351f799b639b4fafa730d80c53350dd9e9858c",
       "model": {
         "auto_levels": false,
         "coupler_scale": 1,
@@ -124,7 +125,7 @@
         "pixels": 274625,
         "scene_kelvin": 5500,
         "screen_grade": 2,
-        "seconds": 0.2657259702682495,
+        "seconds": 0.3060150146484375,
         "spatial_effects": false,
         "stock": "kodachrome64",
         "working": "linear Rec.2020"
@@ -137,23 +138,22 @@
       "name": "Portra 400",
       "title": "Portra 400",
       "filename": "Portra-400.PF3",
-      "identity_share": 0.72,
+      "identity_share": 0.3,
       "black": 0.035,
       "white": 0.96,
+      "timing_strength": 0.5,
       "sharpness": 5,
-      "native_receipt_pf3_sha256": "7c9b1560685f0176586ddc2d8aa3de1a1bc767c0206f085236a080cd5c99d28d",
-      "native_receipt_title": "G7X Portra 400",
-      "native_receipt_note": "Canon native parser/compiler/DPP receipts were made with this look at sharpness 0 and its earlier title. The released file differs only in control 0x1030 (sharpness 5) and title 0x1002; validate.py rebuilds the checked file and checks its hash against the receipts.",
+      "native_canon_validated": false,
       "cube": "luts/portra400.cube",
       "cube_size": 65,
-      "cube_sha256": "e69676076028331a5734e8680da37ef820af2d6740586498326f0a93fb5dc3ca",
+      "cube_sha256": "d6ad50aa5be6d98a18be1d1e0fcc2c426745b1d2553856a7bd2e7c4677746275",
       "pf3": "profiles/Portra-400.PF3",
       "pf3_size": 434511,
-      "pf3_sha256": "4b2991e505e7dd1c8b8dbde2d93f14db54160e25f65d114b8abddee1296e9a57",
+      "pf3_sha256": "f3b7a7bb5ffa36a63897342546136a1ed53f5b00bebaa72b0a69511034cb8b5f",
       "pf3_grid": 33,
       "pf3_channel_bits": 12,
       "display_shaper": "research/shapers/portra400.json",
-      "pf3_table_sha256": "b0f4e1ba4a25eae05d359478a94d0a52a8a68ba3bc709c23b8e850ec13ee3c17",
+      "pf3_table_sha256": "2f9138be7d69df74e045ce4eccd84456a44a0cdeaace21fd4761c2db67f6c065",
       "model": {
         "auto_levels": false,
         "coupler_scale": 1,
@@ -171,7 +171,7 @@
         "pixels": 274625,
         "scene_kelvin": 5500,
         "screen_grade": 2,
-        "seconds": 0.2529090642929077,
+        "seconds": 0.2208709716796875,
         "spatial_effects": false,
         "stock": "portra400",
         "working": "linear Rec.2020"
@@ -192,41 +192,40 @@
       "sharpness": 5,
       "native_canon_validated": false,
       "grade": {
-        "saturation": 0.95,
-        "fade": 0.0,
+        "saturation": 0.965,
         "hues": [
           [
             140,
             35,
-            0.8,
-            -12
+            0.86,
+            -8
           ],
           [
             55,
             25,
-            1.08,
+            1.055,
             0
           ]
         ],
         "highlights": [
-          0.006,
-          0.018
+          0.0042,
+          0.0126
         ],
         "shadows": [
-          -0.006,
-          -0.004
+          -0.0042,
+          -0.0028
         ]
       },
       "cube": "luts/portra400plus.cube",
       "cube_size": 65,
-      "cube_sha256": "141a2050161b85ece3bbf791b84ae1a62d6649fd47e12d956b3bc899d73985dd",
+      "cube_sha256": "07b721c39224b4efc31a0732e4877894d01a38cf82b9b493972324e3d69876d0",
       "pf3": "profiles/Portra-400+.PF3",
       "pf3_size": 434511,
-      "pf3_sha256": "5ab29ebec59dacc44941206f22f55aaa5dda3f502c56705b68983b1fd06d787e",
+      "pf3_sha256": "283b2192c1fe9794e7975afa2411e9fc5afbf26ae0076d874fe7a0d4ab7b27c4",
       "pf3_grid": 33,
       "pf3_channel_bits": 12,
       "display_shaper": "research/shapers/portra400plus.json",
-      "pf3_table_sha256": "7cb60a1a8e9a59e95225513b8f279b9715df9fc07915a000588314d1e7d87f21",
+      "pf3_table_sha256": "aa8e423593031482cdbe9250b6c0fb16d6e09dc3ac258c7be5ae40da06ff7feb",
       "model": {
         "auto_levels": false,
         "coupler_scale": 1,
@@ -244,7 +243,7 @@
         "pixels": 274625,
         "scene_kelvin": 5500,
         "screen_grade": 2,
-        "seconds": 0.2492060661315918,
+        "seconds": 0.3161900043487549,
         "spatial_effects": false,
         "stock": "portra400",
         "working": "linear Rec.2020"
@@ -257,23 +256,22 @@
       "name": "Gold 200",
       "title": "Gold 200",
       "filename": "Gold-200.PF3",
-      "identity_share": 0.65,
+      "identity_share": 0.3,
       "black": 0.025,
       "white": 0.96,
+      "timing_strength": 0.5,
       "sharpness": 5,
-      "native_receipt_pf3_sha256": "f96faa550bffc52192c5b6d16dfa5535726785ac81d9dd04654bb8e063e61429",
-      "native_receipt_title": "G7X Gold 200",
-      "native_receipt_note": "Canon native parser/compiler/DPP receipts were made with this look at sharpness 0 and its earlier title. The released file differs only in control 0x1030 (sharpness 5) and title 0x1002; validate.py rebuilds the checked file and checks its hash against the receipts.",
+      "native_canon_validated": false,
       "cube": "luts/gold200.cube",
       "cube_size": 65,
-      "cube_sha256": "5bad116d631afd6b4fe51118a5d031bd3661219ef7d5277a6c274008fc81b024",
+      "cube_sha256": "b004c25f4561ae979abdd83f5f9e67b75e1155fcc7fe6901a0a2eeee83aa91c0",
       "pf3": "profiles/Gold-200.PF3",
       "pf3_size": 434511,
-      "pf3_sha256": "e3a64225e35d1e0a468c0e02b695426daaad6c39c312ed9cf83acf93d109820a",
+      "pf3_sha256": "acbd2d0d08424d2dec93b6bf1b90a6d16776acd6312300b8929987a219466928",
       "pf3_grid": 33,
       "pf3_channel_bits": 12,
       "display_shaper": "research/shapers/gold200.json",
-      "pf3_table_sha256": "df47216a0dd15edbe4a914420a249e1f86d3ea5b4f69143db4d2eb23025ef1a1",
+      "pf3_table_sha256": "72245d758ad056c470bbeac877aa388db20485ed6d67276725fa5ebb8dcc6e1a",
       "model": {
         "auto_levels": false,
         "coupler_scale": 1,
@@ -291,7 +289,7 @@
         "pixels": 274625,
         "scene_kelvin": 5500,
         "screen_grade": 2,
-        "seconds": 0.24097800254821777,
+        "seconds": 0.23388302326202393,
         "spatial_effects": false,
         "stock": "gold200",
         "working": "linear Rec.2020"
@@ -312,41 +310,41 @@
       "sharpness": 5,
       "native_canon_validated": false,
       "grade": {
-        "midtones": 0.95,
-        "saturation": 1.1,
+        "midtones": 0.98,
+        "saturation": 1.04,
         "hues": [
           [
             100,
             30,
-            1.2,
-            -5
+            1.08,
+            -2
           ],
           [
             260,
             35,
-            0.85,
+            0.94,
             0
           ]
         ],
         "highlights": [
-          0.008,
-          0.03
+          0.0032,
+          0.012
         ],
         "shadows": [
-          0.004,
-          0.012
+          0.0016,
+          0.0048
         ]
       },
       "cube": "luts/gold200plus.cube",
       "cube_size": 65,
-      "cube_sha256": "0ff5d7abe074c92f6e110cda702603136199f273f7872792135a78f02b73da65",
+      "cube_sha256": "bf784d89708096e5ea6c9986fbd2707fe5feb4bbf1ca9fbc339ee3ad5f6b8522",
       "pf3": "profiles/Gold-200+.PF3",
       "pf3_size": 434511,
-      "pf3_sha256": "d7f7918177a8ca63fc0f25f2e357cd674554b6329097b3babf43f41829940e21",
+      "pf3_sha256": "7527865ef9484594c5515380c1dcfc7752b77f4f2f015b38aae92413f0809754",
       "pf3_grid": 33,
       "pf3_channel_bits": 12,
       "display_shaper": "research/shapers/gold200plus.json",
-      "pf3_table_sha256": "fff560696ad49eaab16ac4ada688bd35e0734a07e9fa282464b3e249a42fb9df",
+      "pf3_table_sha256": "8a063e3490cfc233be236e95e6c0d055cff929e7f5602cb56c74b0f71cf3d5e4",
       "model": {
         "auto_levels": false,
         "coupler_scale": 1,
@@ -364,7 +362,7 @@
         "pixels": 274625,
         "scene_kelvin": 5500,
         "screen_grade": 2,
-        "seconds": 0.26147401332855225,
+        "seconds": 0.25773096084594727,
         "spatial_effects": false,
         "stock": "gold200",
         "working": "linear Rec.2020"
@@ -377,23 +375,22 @@
       "name": "Ektar 100",
       "title": "Ektar 100",
       "filename": "Ektar-100.PF3",
-      "identity_share": 0.52,
+      "identity_share": 0.3,
       "black": 0.02,
       "white": 0.965,
+      "timing_strength": 0.5,
       "sharpness": 5,
-      "native_receipt_pf3_sha256": "15194b4c96461b9a958cde382498360f5e7e7876d8316e87de365f2e59edcb2a",
-      "native_receipt_title": "G7X Ektar 100",
-      "native_receipt_note": "Canon native parser/compiler/DPP receipts were made with this look at sharpness 0 and its earlier title. The released file differs only in control 0x1030 (sharpness 5) and title 0x1002; validate.py rebuilds the checked file and checks its hash against the receipts.",
+      "native_canon_validated": false,
       "cube": "luts/ektar100.cube",
       "cube_size": 65,
-      "cube_sha256": "2adbdd8160f45f49bc7cd40c493eed0bc893a561326836b2264821b2ebaa6a1c",
+      "cube_sha256": "ca1bc73602102ccf41230b676688456ecc54dbdbcb888d52ae46334765c58311",
       "pf3": "profiles/Ektar-100.PF3",
       "pf3_size": 434511,
-      "pf3_sha256": "958616e9241b6f7eb0cdcc38aafeb0bd6bb9282f125eb58555d0b93c32838738",
+      "pf3_sha256": "9cc9012b306691ac8a619a10707dfb2c49987d5351113582edeff301234beab8",
       "pf3_grid": 33,
       "pf3_channel_bits": 12,
       "display_shaper": "research/shapers/ektar100.json",
-      "pf3_table_sha256": "60df82d143d7999aa73e4de4e34b2c781cb0896ada0ad791e4ac7d664f362ac6",
+      "pf3_table_sha256": "313bc0bd16733f5fa92024a129d0b9502d5b830c95f09bba228e43829ca2856e",
       "model": {
         "auto_levels": false,
         "coupler_scale": 1,
@@ -411,7 +408,7 @@
         "pixels": 274625,
         "scene_kelvin": 5500,
         "screen_grade": 2,
-        "seconds": 0.24274098873138428,
+        "seconds": 0.23312699794769287,
         "spatial_effects": false,
         "stock": "ektar100",
         "working": "linear Rec.2020"
@@ -432,36 +429,36 @@
       "sharpness": 5,
       "native_canon_validated": false,
       "grade": {
-        "saturation": 1.0,
+        "saturation": 1.12,
         "hues": [
           [
             30,
             25,
-            1.06,
+            1.1,
             0
           ],
           [
             255,
             30,
-            1.06,
+            1.12,
             0
           ]
         ],
         "shadows": [
           -0.004,
-          -0.01
+          -0.012
         ]
       },
       "cube": "luts/ektar100plus.cube",
       "cube_size": 65,
-      "cube_sha256": "c2051da793caaf7519cf02a015a80007d4857357101d2fc5d8eaf3a0520dda98",
+      "cube_sha256": "d50ac34e89e798a1f1a9c08b232eae0d67bd0fa29270e5fa140a1de43fcdc918",
       "pf3": "profiles/Ektar-100+.PF3",
       "pf3_size": 434511,
-      "pf3_sha256": "059ae7c028e53fd9eaf1b6f2f5a753c43d2e9bda6d2d4d6164cc5fdf9d265c52",
+      "pf3_sha256": "2a9cefb1605a5d8b4843eeb0c9947c0cd7a76e8cf3f38de36e10836813958f11",
       "pf3_grid": 33,
       "pf3_channel_bits": 12,
       "display_shaper": "research/shapers/ektar100plus.json",
-      "pf3_table_sha256": "d3a814fd0cc161014cbb27ad6a14cfe65d279b693e39a598f4f5dc4762fd1cb7",
+      "pf3_table_sha256": "391dd8f5a9efb9ee174d07828dd8fb6dd467ee63818327a0b8ace569898fd8d7",
       "model": {
         "auto_levels": false,
         "coupler_scale": 1,
@@ -479,7 +476,7 @@
         "pixels": 274625,
         "scene_kelvin": 5500,
         "screen_grade": 2,
-        "seconds": 0.24056494235992432,
+        "seconds": 0.2374500036239624,
         "spatial_effects": false,
         "stock": "ektar100",
         "working": "linear Rec.2020"
@@ -492,23 +489,22 @@
       "name": "Pro 400H",
       "title": "Pro 400H",
       "filename": "Pro-400H.PF3",
-      "identity_share": 0.78,
+      "identity_share": 0.3,
       "black": 0.04,
       "white": 0.96,
+      "timing_strength": 0.5,
       "sharpness": 5,
-      "native_receipt_pf3_sha256": "bfccf7ec634adfda6ea348ab9cbd9c2b0d0f2bd0d1dcbe919b8c4315c3dc2c91",
-      "native_receipt_title": "G7X Pro 400H",
-      "native_receipt_note": "Canon native parser/compiler/DPP receipts were made with this look at sharpness 0 and its earlier title. The released file differs only in control 0x1030 (sharpness 5) and title 0x1002; validate.py rebuilds the checked file and checks its hash against the receipts.",
+      "native_canon_validated": false,
       "cube": "luts/pro400h.cube",
       "cube_size": 65,
-      "cube_sha256": "bcf92e39a883adf5f834f6823568c283f0f815de015b903e24330514a272440e",
+      "cube_sha256": "e4fd172469d1514e24aa8b380e385f75fbd8b1e757d00c82229800556eb9fa58",
       "pf3": "profiles/Pro-400H.PF3",
       "pf3_size": 434511,
-      "pf3_sha256": "c390e7b4d533ac9a24b7c3f7f3f072e393612c1c8474875f22793a77b18f07c9",
+      "pf3_sha256": "18148612ffd1d5c3b8f08299a05b39263890ea0e6a28c7fc63de5e6acd0b5a10",
       "pf3_grid": 33,
       "pf3_channel_bits": 12,
       "display_shaper": "research/shapers/pro400h.json",
-      "pf3_table_sha256": "9550670556ea53532159124a806dd76b78b55fb41db74552d7553c229b7fa6f5",
+      "pf3_table_sha256": "c81998f8ca725a71e5e0560836cd1bd483effa1733da4f3afcf139b907158fe3",
       "model": {
         "auto_levels": false,
         "coupler_scale": 1,
@@ -526,7 +522,7 @@
         "pixels": 274625,
         "scene_kelvin": 5500,
         "screen_grade": 2,
-        "seconds": 0.24429702758789062,
+        "seconds": 0.23566198348999023,
         "spatial_effects": false,
         "stock": "pro400h",
         "working": "linear Rec.2020"
@@ -547,36 +543,36 @@
       "sharpness": 5,
       "native_canon_validated": false,
       "grade": {
-        "midtones": 0.92,
-        "fade": 0.01,
-        "saturation": 0.85,
+        "midtones": 0.945,
+        "fade": 0.007,
+        "saturation": 0.895,
         "hues": [
           [
             150,
             40,
-            0.95,
-            15
+            0.965,
+            10
           ]
         ],
         "shadows": [
-          -0.012,
-          -0.008
+          -0.0084,
+          -0.0056
         ],
         "highlights": [
-          0.004,
-          -0.002
+          0.0028,
+          -0.0014
         ]
       },
       "cube": "luts/pro400hplus.cube",
       "cube_size": 65,
-      "cube_sha256": "3b96783871f1ce53ee10e92c1a2fb0a0782ab4f6b48adb386513d764c2116d1d",
+      "cube_sha256": "17efaa7ae22e121298d7ce06d30ed38996d562db5650bf38f2d13f31433e26a3",
       "pf3": "profiles/Pro-400H+.PF3",
       "pf3_size": 434511,
-      "pf3_sha256": "fca6d51109884d8e501e3c0b2e39c6b99dc34767aef37ae83cdac02a8462958e",
+      "pf3_sha256": "747148319990dd1508b4c694485b960943b98a81f3c1b2adfacd8324de6ac4a2",
       "pf3_grid": 33,
       "pf3_channel_bits": 12,
       "display_shaper": "research/shapers/pro400hplus.json",
-      "pf3_table_sha256": "0a293e22147adbbd350e2418de813dfb713b1a393ff70a4729ecd3c687b9c386",
+      "pf3_table_sha256": "7ad98810f85c96a1492e11b429bda65eaacce0fc8a1890a33f919a960edc66a1",
       "model": {
         "auto_levels": false,
         "coupler_scale": 1,
@@ -594,7 +590,7 @@
         "pixels": 274625,
         "scene_kelvin": 5500,
         "screen_grade": 2,
-        "seconds": 0.24905693531036377,
+        "seconds": 0.2571370601654053,
         "spatial_effects": false,
         "stock": "pro400h",
         "working": "linear Rec.2020"
@@ -607,23 +603,22 @@
       "name": "Tri-X 400",
       "title": "Tri-X 400",
       "filename": "Tri-X-400.PF3",
-      "identity_share": 0.4,
+      "identity_share": 0.3,
       "black": 0.015,
       "white": 0.96,
+      "timing_strength": 0.5,
       "sharpness": 5,
-      "native_receipt_pf3_sha256": "f2aced9e09aa0724880985a67ca9feecbadaed7c2c041686769d7609a2fdf810",
-      "native_receipt_title": "G7X Tri-X 400",
-      "native_receipt_note": "Canon native parser/compiler/DPP receipts were made with this look at sharpness 0 and its earlier title. The released file differs only in control 0x1030 (sharpness 5) and title 0x1002; validate.py rebuilds the checked file and checks its hash against the receipts.",
+      "native_canon_validated": false,
       "cube": "luts/trix400.cube",
       "cube_size": 65,
-      "cube_sha256": "a5050dc6b66e640c9c5e3dd1c5c476e086e76ff46a2815f2358583587e115b86",
+      "cube_sha256": "d87d29f742dd411dcc7bc566121abe5a5928aca797d64a5b0a0f0b0fb9ff9f1e",
       "pf3": "profiles/Tri-X-400.PF3",
       "pf3_size": 434511,
-      "pf3_sha256": "9cc85a04ac1a8e9686892440db213d5379923ed042e543d3a39b6a477ad9f8dc",
+      "pf3_sha256": "ba69e35fab320f9ffad036736997b32034b2440ae9aa9b672bb2a03d1f23d5bd",
       "pf3_grid": 33,
       "pf3_channel_bits": 12,
       "display_shaper": "research/shapers/trix400.json",
-      "pf3_table_sha256": "1b5ca4060dbfe09a9ad3e08917c86df2c0eafdcaaec4cfb46be8059472070d51",
+      "pf3_table_sha256": "ba6facebf07321fd0516e0499c388f86555844415bf32351186bea73bf20d921",
       "model": {
         "auto_levels": false,
         "coupler_scale": 1,
@@ -641,7 +636,7 @@
         "pixels": 274625,
         "scene_kelvin": 5500,
         "screen_grade": 2,
-        "seconds": 0.25041401386260986,
+        "seconds": 0.2243189811706543,
         "spatial_effects": false,
         "stock": "trix400",
         "working": "linear Rec.2020"
@@ -650,28 +645,29 @@
       "pf3_representation": "complete 33-cubed camera table plus parametric DPP preview approximation"
     },
     {
-      "id": "hp5plus400",
-      "name": "HP5 Plus",
-      "title": "HP5 Plus",
-      "filename": "HP5-Plus.PF3",
-      "identity_share": 0.55,
-      "black": 0.02,
-      "white": 0.96,
+      "id": "trix400plus",
+      "name": "Tri-X 400+",
+      "title": "Tri-X 400+",
+      "filename": "Tri-X-400+.PF3",
+      "stock": "trix400",
+      "identity_share": 0.1,
+      "black": 0.01,
+      "white": 0.965,
       "sharpness": 5,
       "native_canon_validated": false,
-      "extra_comments": [
-        "Monochrome negative stock, ILFOTEC HC 1+31 development record."
-      ],
-      "cube": "luts/hp5plus400.cube",
+      "grade": {
+        "midtones": 0.88
+      },
+      "cube": "luts/trix400plus.cube",
       "cube_size": 65,
-      "cube_sha256": "26fd9865bb6d052455a427cc18baf562c4401bd5d51bf231c0ff0303053742d8",
-      "pf3": "profiles/HP5-Plus.PF3",
+      "cube_sha256": "26892a0eb1d6d57ee7ba5d376c5109b9005b4b0a139ecfdf296c88bac56793d6",
+      "pf3": "profiles/Tri-X-400+.PF3",
       "pf3_size": 434511,
-      "pf3_sha256": "1a90836a60a3441e833c7913bf52c46859af996aee026b3e73ed0f95cb85e603",
+      "pf3_sha256": "27be0f589d91b7c0aa772535a8d483a8e6d62a973c7478847e423284ef3f52c0",
       "pf3_grid": 33,
       "pf3_channel_bits": 12,
-      "display_shaper": "research/shapers/hp5plus400.json",
-      "pf3_table_sha256": "3c3930393ee1cab08d75abaf6c5df9ac575e9e211fbae2e9457c404573cc93b7",
+      "display_shaper": "research/shapers/trix400plus.json",
+      "pf3_table_sha256": "43a4ade688a4a399e176542b47bd2f7ff93296d0d27d5df9aa2ed1a300d33d40",
       "model": {
         "auto_levels": false,
         "coupler_scale": 1,
@@ -689,7 +685,56 @@
         "pixels": 274625,
         "scene_kelvin": 5500,
         "screen_grade": 2,
-        "seconds": 0.23822593688964844,
+        "seconds": 0.5326420068740845,
+        "spatial_effects": false,
+        "stock": "trix400",
+        "working": "linear Rec.2020"
+      },
+      "camera_projection": "research/camera-fits/trix400plus.json",
+      "pf3_representation": "complete 33-cubed camera table plus parametric DPP preview approximation"
+    },
+    {
+      "id": "hp5plus400",
+      "name": "HP5 Plus",
+      "title": "HP5 Plus",
+      "filename": "HP5-Plus.PF3",
+      "identity_share": 0.3,
+      "black": 0.02,
+      "white": 0.96,
+      "timing_strength": 0.5,
+      "sharpness": 5,
+      "native_canon_validated": false,
+      "extra_comments": [
+        "Monochrome negative stock, ILFOTEC HC 1+31 development record."
+      ],
+      "cube": "luts/hp5plus400.cube",
+      "cube_size": 65,
+      "cube_sha256": "ada07695a952d713b55af3e21c5c02074fd5b0a05c311319c9ae70dee8b77518",
+      "pf3": "profiles/HP5-Plus.PF3",
+      "pf3_size": 434511,
+      "pf3_sha256": "5fb2f8cf0e0e69f62b88dc9508b0dae454493b087e5439579032e93a079852e3",
+      "pf3_grid": 33,
+      "pf3_channel_bits": 12,
+      "display_shaper": "research/shapers/hp5plus400.json",
+      "pf3_table_sha256": "e2b9fc1534939542cf74225881f7fd19abf517484a2da59bb3aabaddf27681e3",
+      "model": {
+        "auto_levels": false,
+        "coupler_scale": 1,
+        "couplers": "local cross-layer preserved",
+        "delivery": "linear-sRGB luminance-axis soft chroma compression before clipping",
+        "digital_reference": "graded-print",
+        "exposure_ev": 0,
+        "gamut_ceiling": 0.985,
+        "gamut_knee": 0.8,
+        "grain": false,
+        "halation": false,
+        "halide_available": true,
+        "local_tone": false,
+        "paper": "screen",
+        "pixels": 274625,
+        "scene_kelvin": 5500,
+        "screen_grade": 2,
+        "seconds": 0.21915698051452637,
         "spatial_effects": false,
         "stock": "hp5plus400",
         "working": "linear Rec.2020"
@@ -709,21 +754,21 @@
       "sharpness": 5,
       "native_canon_validated": false,
       "grade": {
-        "midtones": 0.92
+        "midtones": 0.88
       },
       "extra_comments": [
         "Monochrome negative stock, ILFOTEC HC 1+31 development record."
       ],
       "cube": "luts/hp5plus400plus.cube",
       "cube_size": 65,
-      "cube_sha256": "ca626a4f90f73f67b9b9902ed69de40ce9f3a2708950a347827adc314bfde616",
+      "cube_sha256": "b29896a0a264b7e753a65370eb5a3a88c9474acd7403b900d297a9c629619956",
       "pf3": "profiles/HP5-Plus+.PF3",
       "pf3_size": 434511,
-      "pf3_sha256": "8f0fd4e9c7c76d8ab20a1765967eb0f2cfa6e381c9c75ae24d1f6fb5e721a588",
+      "pf3_sha256": "89f747cee852a3afb698cc5679eb55751235870a6dcd65aa5e8c2f2d2dfb04c8",
       "pf3_grid": 33,
       "pf3_channel_bits": 12,
       "display_shaper": "research/shapers/hp5plus400plus.json",
-      "pf3_table_sha256": "7b2e1987272d3eed52d6063d5c007568d4533b9466f2ce666df6d594aea482a1",
+      "pf3_table_sha256": "8e361afda3d7364bdff99097e41ed41f18242c1914bc639ab9f781e3717cef2a",
       "model": {
         "auto_levels": false,
         "coupler_scale": 1,
@@ -741,7 +786,7 @@
         "pixels": 274625,
         "scene_kelvin": 5500,
         "screen_grade": 2,
-        "seconds": 0.23890507221221924,
+        "seconds": 0.28148603439331055,
         "spatial_effects": false,
         "stock": "hp5plus400",
         "working": "linear Rec.2020"
@@ -754,9 +799,10 @@
       "name": "Infrared Color",
       "title": "Infrared Color",
       "filename": "Infrared-Color.PF3",
-      "identity_share": 0.5,
+      "identity_share": 0.3,
       "black": 0.085,
       "white": 0.95,
+      "timing_strength": 0.5,
       "sharpness": 5,
       "native_canon_validated": false,
       "grade": {
@@ -768,14 +814,14 @@
       ],
       "cube": "luts/infraredcolor.cube",
       "cube_size": 65,
-      "cube_sha256": "2a86ae581c58ffaba1f9e8b9a36accb4d51cb724bcca016814bb147e225f5ec3",
+      "cube_sha256": "1836c9b525b1ee7390d8c6fd877c7a185fe9fb4090770be384a8930c107686f4",
       "pf3": "profiles/Infrared-Color.PF3",
       "pf3_size": 434511,
-      "pf3_sha256": "5b81c140aa5c9fb9bd2c6944fd2a6f6da5e3a193058acb30eb47d882fa9c30be",
+      "pf3_sha256": "2b0bd652588f92b27377f2ae745431fe790db2692a278c7f63017bbc1369f507",
       "pf3_grid": 33,
       "pf3_channel_bits": 12,
       "display_shaper": "research/shapers/infraredcolor.json",
-      "pf3_table_sha256": "04799b0e3164124ff5e9eea768032428605aa30ce93c0372e067aa7480f56571",
+      "pf3_table_sha256": "9e8cb11f18e14a72dcc1be4c1522328912ff7ecaa018ad53b56608062301f0fc",
       "model": {
         "auto_levels": false,
         "coupler_scale": 1,
@@ -793,7 +839,7 @@
         "pixels": 274625,
         "scene_kelvin": 5500,
         "screen_grade": 2,
-        "seconds": 0.25032901763916016,
+        "seconds": 0.2503730058670044,
         "spatial_effects": false,
         "stock": "infraredcolor",
         "working": "linear Rec.2020"
@@ -814,20 +860,20 @@
       "native_canon_validated": false,
       "grade": {
         "fade": -0.16,
-        "midtones": 0.88,
-        "saturation": 1.15,
+        "midtones": 0.915,
+        "saturation": 1.1,
         "hues": [
           [
             25,
             30,
-            1.3,
-            -6
+            1.2,
+            -4
           ],
           [
             205,
             35,
-            1.1,
-            8
+            1.07,
+            5.5
           ]
         ]
       },
@@ -837,14 +883,14 @@
       ],
       "cube": "luts/infraredcolorplus.cube",
       "cube_size": 65,
-      "cube_sha256": "8e744d0c8274d00f581f0ee9baa1619f5d78f98520ca245be1171eb6bdee9063",
+      "cube_sha256": "857c684953e2e03d47ee0ccab2497d743f4be68150dd599a6993e213111c4618",
       "pf3": "profiles/Infrared-Color+.PF3",
       "pf3_size": 434511,
-      "pf3_sha256": "9afc38fd6d8e2683d3d8ec490b032ef5d6594311c13187e6a1a46b6d7f1a40f1",
+      "pf3_sha256": "d85d117d9539b51d95c842f86b1f05cf33e69ac7f95ce8685cf8bde334c50ed3",
       "pf3_grid": 33,
       "pf3_channel_bits": 12,
       "display_shaper": "research/shapers/infraredcolorplus.json",
-      "pf3_table_sha256": "f4092462f083b9b2808c63fe5b1da167ff53a92e4de602087bbdc6da55c77f8f",
+      "pf3_table_sha256": "a22dedd5f7c4a2072f9c90f983dd7d959d19d1ab074d17e6082ba2c721dfdd9b",
       "model": {
         "auto_levels": false,
         "coupler_scale": 1,
@@ -862,7 +908,7 @@
         "pixels": 274625,
         "scene_kelvin": 5500,
         "screen_grade": 2,
-        "seconds": 0.2585639953613281,
+        "seconds": 0.24519598484039307,
         "spatial_effects": false,
         "stock": "infraredcolor",
         "working": "linear Rec.2020"

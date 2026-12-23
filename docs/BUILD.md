@@ -17,9 +17,8 @@ python3 -m venv .venv
 `validate.py` checks every CUBE/PF3 hash, independently decodes the profiles,
 compares their complete dense tables with the CUBE samples, reconstructs all
 every PF3 file byte-for-byte from public build inputs, checks gray continuity,
-and verifies all linked examples and final native Canon receipts. Looks
-flagged `native_canon_validated: false` (Kodachrome 64, HP5 Plus, Infrared Color and the + looks) must not appear in
-those receipts.
+and verifies all linked examples. It also checks that no released file
+claims Canon's native reports, which cover earlier versions.
 
 The original mathematical `resources/neutral-calibration.pf3` provides a public
 format calibration input. No private reference or Canon library is needed to

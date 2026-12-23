@@ -4,14 +4,39 @@
   "development": "Canon Digital Photo Professional exports of each RAW in sRGB, once in the Neutral and once in the Standard Picture Style. Neutral is the input for the looks; Standard is the comparison image. Reduced to 1920 px longest edge, JPEG quality 90, embedded sRGB, no metadata. DPP renderings, not JPEGs made by the camera.",
   "images": [
     {
+      "id": "img-8761",
+      "name": "Toy caf\u00e9 in sunlight",
+      "role": "main",
+      "camera": "Canon PowerShot G7 X Mark III",
+      "neutral_export": "IMG_8761_n.JPG",
+      "neutral_export_sha256": "86bd2d2d137a135d42c9ea1b403fcf4e32602902151415fa7dcfe5340bd986ba",
+      "standard_export": "IMG_8761_s.JPG",
+      "standard_export_sha256": "b2a83e157398959cef733943667e471ed636ba58142195b15149a5ee934cd578",
+      "exports_redistributed": false,
+      "export_dimensions": [
+        5472,
+        3648
+      ],
+      "centre_crop_fraction": 1.0,
+      "path": "examples/source/img-8761.jpg",
+      "output_dimensions": [
+        1920,
+        1280
+      ],
+      "output_sha256": "bc201124e211e5cc4935e03891cbe709dfb0f332bd756dd01d85271701e8e0bc",
+      "output_bytes": 503072,
+      "standard_path": "examples/standard/img-8761.jpg",
+      "standard_sha256": "ac927f51dc39bcb242fa961249a7b9f99f074e576e613d25745c05f6153f17af"
+    },
+    {
       "id": "img-9059",
       "name": "Salvia and red flowers",
       "role": "colour",
       "camera": "Canon PowerShot G7 X Mark III",
       "neutral_export": "IMG_9059_n.JPG",
-      "neutral_export_sha256": "c9a663acb3a4c8915939e9aa838403769d706f543cb777dda23dea9c7031b40c",
+      "neutral_export_sha256": "1e985aea13b6a7c407760848c6ca4017acfafcfde53c6049fe1bc956dbbf9227",
       "standard_export": "IMG_9059_s.JPG",
-      "standard_export_sha256": "e18fd7ba9bfbae32c5e9c04e9ad6aea936d35defc2b8547ff08fdae7f593460e",
+      "standard_export_sha256": "cfebd246b6e9ab600173af3e921b24208ec24b50b1a6be10b1117a987bb74830",
       "exports_redistributed": false,
       "export_dimensions": [
         3648,
@@ -23,10 +48,10 @@
         1280,
         1920
       ],
-      "output_sha256": "5da7b32413ec5e0a0d59db93a68e7dceeec791d2b0426e8943982609d55406c3",
-      "output_bytes": 906095,
+      "output_sha256": "0e26021446381b56da8a204723b9795ab981709959ad91e572b166db342cffdf",
+      "output_bytes": 1039344,
       "standard_path": "examples/standard/img-9059.jpg",
-      "standard_sha256": "41e9b86ffaf74a4ca4890598fc8bdf9f8c7f0e2f163b7369842721f0c80df611"
+      "standard_sha256": "d66e411382fea10c34adb89d8e747be024f689cd5ff2ac2a2764aefa435cd310"
     },
     {
       "id": "img-9367",
@@ -34,9 +59,9 @@
       "role": "gallery",
       "camera": "Canon PowerShot G7 X Mark III",
       "neutral_export": "IMG_9367_n.JPG",
-      "neutral_export_sha256": "90d73b52cbe6aa45fe5ac237b8973d1852cd7d0883cec35e0f6ea75f878d14a4",
+      "neutral_export_sha256": "578ff0f75ba13ccfbf36c52491b7b4fd319c55b76ad3ad61d7f22ba5d3b6506f",
       "standard_export": "IMG_9367_s.JPG",
-      "standard_export_sha256": "ca1a0689096fcfc1d3032e8db4343ee8ffc58ff377d9de0622ccd5e0c78dd36e",
+      "standard_export_sha256": "19a130f87119cd4800bd57bf7908bb83cc57d990a28a4cb8932ca0809ba8f59b",
       "exports_redistributed": false,
       "export_dimensions": [
         3648,
@@ -48,20 +73,20 @@
         1280,
         1920
       ],
-      "output_sha256": "4e5c56dc3856920b668ee2575c1994fff1c7b186104a987daa8e4f1053adf2c3",
-      "output_bytes": 452689,
+      "output_sha256": "a9833601b58770b987934c18fd041329695747c0f41f4088e22c7d7873385b0d",
+      "output_bytes": 562428,
       "standard_path": "examples/standard/img-9367.jpg",
-      "standard_sha256": "24070c7f070cc9e374b1d9cbe34e8712c7dab99991a1447c6da6eea75bb7dd9d"
+      "standard_sha256": "e930d76547efccc798803d1e5219c7056f94e895dbf5df32a0c762386532b72e"
     },
     {
       "id": "img-9554",
       "name": "Boats on a calm bay",
-      "role": "main",
+      "role": "gallery",
       "camera": "Canon PowerShot G7 X Mark III",
       "neutral_export": "IMG_9554_n.JPG",
-      "neutral_export_sha256": "2099ec8c9c2ec9deb03456df9a62202f3240e7b3f1ea521fc65425ba20263761",
+      "neutral_export_sha256": "e483be72f11e76d8e80aca076bfb0e67174131647561deb02f1c5c6b6357c48c",
       "standard_export": "IMG_9554_s.JPG",
-      "standard_export_sha256": "4eb836620d5b8128e6219e8b145e554b5abff9f88db3f13a3909c3ebfa570e74",
+      "standard_export_sha256": "caae4789e3be44823acf3f555fb86ca908e9b77aa39a3d26b695c7c22135ca99",
       "exports_redistributed": false,
       "export_dimensions": [
         5472,
@@ -73,10 +98,10 @@
         1920,
         1280
       ],
-      "output_sha256": "86405e5ec5ad776ae3d0f8a8340071d1e5cf9e2db6fff36b16a12f25590bff69",
-      "output_bytes": 397911,
+      "output_sha256": "fd0345cc77caad66b0a7324a89dc0feeeb267187fc802f272dae319e230efbf4",
+      "output_bytes": 484081,
       "standard_path": "examples/standard/img-9554.jpg",
-      "standard_sha256": "41e3e11bf2746aeb169fe296500184256195332146467d4163db23ab235e53d4"
+      "standard_sha256": "f185effb98f6b831a4269b57b32da263148bd0050771a736c8e95f01f70570f2"
     },
     {
       "id": "img-8982",
@@ -84,9 +109,9 @@
       "role": "gallery",
       "camera": "Canon PowerShot G7 X Mark III",
       "neutral_export": "IMG_8982_n.JPG",
-      "neutral_export_sha256": "b582802f77b08faf128f7f0f3db5c6740101c065f22eb961db9d87070e54cf0a",
+      "neutral_export_sha256": "ad414b887d7eaa3cb467e1576ae558c3aad3b0a607a047f4fe7b10b8f4237342",
       "standard_export": "IMG_8982_s.JPG",
-      "standard_export_sha256": "ea16e8d6bf3bc31b7d297bb6c0c1c38867a33c0029790653c20565fb2d79dd1d",
+      "standard_export_sha256": "b8a0ec73f01752670335093d85e3aff2fab1f767dc839c3bc9d15ce490bdbd36",
       "exports_redistributed": false,
       "export_dimensions": [
         5472,
@@ -98,10 +123,60 @@
         1920,
         1280
       ],
-      "output_sha256": "a5bbf1782625ef350d31ce85e92ea78467611e46dda2447311a3886220b2f377",
-      "output_bytes": 390114,
+      "output_sha256": "875a2df2ca664ff0bd61e05b13abc1ed8ec1b5fbb73c762cbc3e50df4933582b",
+      "output_bytes": 498033,
       "standard_path": "examples/standard/img-8982.jpg",
-      "standard_sha256": "32ef7afcab129adb06e89dd86f3ce481656e7d3bf37523d38681629475d3e6e1"
+      "standard_sha256": "8d35c646fd16b1621c0ac103983aab443861ccc655044287f76bd4efd0954034"
+    },
+    {
+      "id": "img-9285",
+      "name": "Autumn trees in a park",
+      "role": "gallery",
+      "camera": "Canon PowerShot G7 X Mark III",
+      "neutral_export": "IMG_9285_n.JPG",
+      "neutral_export_sha256": "f427b9d38fa2959f1410a4f9532d2ed863ae6570b14181d2f55e4be1ca990d36",
+      "standard_export": "IMG_9285_s.JPG",
+      "standard_export_sha256": "8b463aef53b60c4a6a6d35f3ee4e0f585eb5a8fe0554918ec55d6e498d4e4c68",
+      "exports_redistributed": false,
+      "export_dimensions": [
+        3648,
+        5472
+      ],
+      "centre_crop_fraction": 1.0,
+      "path": "examples/source/img-9285.jpg",
+      "output_dimensions": [
+        1280,
+        1920
+      ],
+      "output_sha256": "310a1192e487d3461e249bcd77d0349a12e16616d0cad734a030f5fe64433975",
+      "output_bytes": 632953,
+      "standard_path": "examples/standard/img-9285.jpg",
+      "standard_sha256": "c0ff605919a5f4f0ed843604e0bc51c4fb7b7e89f30bc1c91025523f2eb5c6c0"
+    },
+    {
+      "id": "img-9400",
+      "name": "Forest road in autumn",
+      "role": "gallery",
+      "camera": "Canon PowerShot G7 X Mark III",
+      "neutral_export": "IMG_9400_n.JPG",
+      "neutral_export_sha256": "94b57e8d903c0e83ae172ac954dad73237908be37a4bcedc3d90322c405d298e",
+      "standard_export": "IMG_9400_s.JPG",
+      "standard_export_sha256": "48beaaddc9709b2c5160926f2c685ae9b0d08ece06a8bd607cc63d07d80476bd",
+      "exports_redistributed": false,
+      "export_dimensions": [
+        3648,
+        5472
+      ],
+      "centre_crop_fraction": 1.0,
+      "path": "examples/source/img-9400.jpg",
+      "output_dimensions": [
+        1280,
+        1920
+      ],
+      "output_sha256": "7e72d448a6129b2b57eede37c4a0aa74d1ee091b0305168b88cb13e59ba79542",
+      "output_bytes": 1055671,
+      "standard_path": "examples/standard/img-9400.jpg",
+      "standard_sha256": "b2daee33df207c8fd835b0eed409615004e3572a974a23019f2040b951f35cf3"
     },
     {
       "id": "img-9417",
@@ -109,7 +184,7 @@
       "role": "gallery",
       "camera": "Canon PowerShot G7 X Mark III",
       "neutral_export": "IMG_9417_n.JPG",
-      "neutral_export_sha256": "c3a2fb9e54a0d3c5d3b8416c0ca081021bfe56f0ff769af349a15175ef6c2111",
+      "neutral_export_sha256": "d42b4373cd4bf412e5302327c2c555f2d7f1899e2399a1c786a2fe2569f45c6d",
       "standard_export": "IMG_9417_s.JPG",
       "standard_export_sha256": "f956df859e45f997c92a855538cc22c7ef97e4869b169cba4a44ddfdaed8a530",
       "exports_redistributed": false,
@@ -123,8 +198,8 @@
         1920,
         1280
       ],
-      "output_sha256": "aac5a5b251af47f01b91492d2fafe9c0005b69a19ccb0631178e33d13270eeb4",
-      "output_bytes": 831254,
+      "output_sha256": "8fd69fb590d44bef64060d19ca2acedf90a51bca18ce20ea5db1d8cce992e1db",
+      "output_bytes": 975158,
       "standard_path": "examples/standard/img-9417.jpg",
       "standard_sha256": "96541f4dc287a32f4ad2e2fe0d6690c53e39b52e1b1bc19aee7533fe0d483c4a"
     },
@@ -134,7 +209,7 @@
       "role": "gallery",
       "camera": "Canon PowerShot G7 X Mark III",
       "neutral_export": "IMG_9549_n.JPG",
-      "neutral_export_sha256": "d4193f6aef21d19990f02f9ca00a51121e23758942460351af5f8e1047d45802",
+      "neutral_export_sha256": "81d1b8015f9061e986c767ff3e714cbc571b9cecda3a5f40591bd3232225a1e3",
       "standard_export": "IMG_9549_s.JPG",
       "standard_export_sha256": "a8cf20248337bf9d89cc51777fa5787555c62c7facfa2376be48068faf3ce2ad",
       "exports_redistributed": false,
@@ -148,8 +223,8 @@
         1920,
         1280
       ],
-      "output_sha256": "36e537f4044feb067c0e12f24a86d6a11522d169a616b2ae157bba88d20d4786",
-      "output_bytes": 616080,
+      "output_sha256": "10ceb29c3a86bb818808dfd55c715938be7656bc1028940121874327c442c3b4",
+      "output_bytes": 693864,
       "standard_path": "examples/standard/img-9549.jpg",
       "standard_sha256": "701cc690efb9454e02a65b553d8a0b51976c3532d7de3ba6ad9976ccf80cfc8d"
     },
@@ -159,7 +234,7 @@
       "role": "gallery",
       "camera": "Canon PowerShot G7 X Mark III",
       "neutral_export": "IMG_9557_n.JPG",
-      "neutral_export_sha256": "8f0ba656c8a306a73859d48f0509b108b39ed0c1a180ef80e2283945807e637b",
+      "neutral_export_sha256": "539bc668595ecb1059302a87420e3db01c5f2afcd3385201cb3afeb9861d9279",
       "standard_export": "IMG_9557_s.JPG",
       "standard_export_sha256": "1da1820bb5e395eda00cbdb85a347bcb6cd9aae141baa8335bae02ab2f595623",
       "exports_redistributed": false,
@@ -173,8 +248,8 @@
         1920,
         1280
       ],
-      "output_sha256": "647ceff39bd54b24e9e8b9161657aead6f0921af0bd781ee5e87e03f98544d1b",
-      "output_bytes": 726388,
+      "output_sha256": "c591cbf6e0c3b9824471d1b8d7e00b2ae38c25a9a4aa3f4aa0b72b2e6716f9a7",
+      "output_bytes": 832334,
       "standard_path": "examples/standard/img-9557.jpg",
       "standard_sha256": "ea1f12e6dd1bd7170a81ba227b6472bd3c3393d53326b2379eefbfeddf4de98f"
     }

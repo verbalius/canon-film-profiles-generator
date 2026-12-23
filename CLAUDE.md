@@ -78,10 +78,12 @@ missing id.
   pixel statistics or one small contact sheet.
 - **Example re-renders:** `save_jpeg` in `scripts/stable_jpeg.py` keeps a
   file whose pixels did not change, so unchanged photos cause no git churn.
-- **Native receipts:** the original five looks have Canon native receipts.
-  Looks marked `native_canon_validated: False` must not appear in them.
-  `native_receipt_pf3_sha256` covers the sharpness-0 versions. The hashes
-  under their earlier "G7X ..." titles, and live in `NATIVE_RECEIPTS` in `scripts/bake.py`, so a re-bake keeps them.
+- **Native checks:** Canon's native reports in `research/canon-*.json` cover earlier
+  versions of the original five looks only. Every look is
+  `native_canon_validated: False` until the current files are checked again.
+- **Plain looks:** all use `PLAIN_SHARE` and `PLAIN_TIMING` in `scripts/bake.py`
+  and no creative grade (owner's request). The + looks are a modest step beyond
+  them, not a heavy stylisation: a mean ΔE76 of about 3 to 5 from the plain look.
 - **Sharpness:** every PF3 uses sharpness 5, fineness 2, threshold 4, the
   owner's preference (`"sharpness": 5` in `LOOKS`).
 - **Never commit or redistribute reference material:** the DPReview G7 X III CR3, the E-55 PDF, published Kodachrome scans,

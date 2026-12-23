@@ -1,8 +1,18 @@
 Film Profiles for Canon (formerly G7X Film Lab), unreleased
 
+- Give the plain looks more character without creative grading: every stock now
+  keeps 70% of its own tone curve and half of its own grey tint, with the same
+  settings for all. Earlier each had its own, more restrained settings.
+- Lighten the grades of the + looks (HP5 Plus+ has slightly lighter midtones and
+  Ektar 100+ slightly more colour) so that each is a modest step from its plain look.
+- Add Tri-X 400+. All camera files changed; register them again.
+- Canon's native checks cover the earlier versions of five looks, no longer the
+  released files, so the receipts were removed from the bake.
+- Re-export the example photos with the same sharpness in Neutral and Standard, add
+  new ones and change the main photo.
 - Rename the project, since the looks are not tied to one camera. Style titles
   drop their "G7X" prefix (Portra 400+, not G7X Portra 400+), so register the
-  files again to see the new names. Colours are unchanged. The Python package is
+  files again to see the new names. The Python package is
   now filmprofiles and the desktop command film-profiles.
 - Remove leftovers: the OPEN-ME launchers (open index.html instead), the review
   of the replaced example photos, an old build-environment record and the unused
@@ -16,7 +26,6 @@ Film Profiles for Canon (formerly G7X Film Lab), unreleased
   Gold 200+, Ektar 100+, Pro 400H+, Infrared Color and Infrared Color+; register
   them again to use the new versions. Gold 200+ and Infrared Color+ change most.
   The other eight looks are unchanged. validate.py now rejects clipped LUTs.
-- Keep the native Canon receipts of the original five looks when re-baking.
 - Describe slide-based looks correctly in the CUBE headers (viewed directly, no
   print stage). Colours are unchanged.
 - Take look counts from the look list, check the "Original" comparison images,

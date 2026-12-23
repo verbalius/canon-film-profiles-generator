@@ -18,52 +18,42 @@ from filmprofiles.pf3 import build_profile, calibrate_identity, parse_profile
 from filmprofiles.adaptation import calibrate_display_shaper, creative_grade, neutral_print_timing
 
 ENGINE_COMMIT = "3a789c436716c902654f248166ebb4f580611146"
+# Every plain look uses the same two settings, so the differences between them
+# come from the film data, not from per-stock tuning: 70% of the stock's own tone
+# curve and half of its own grey tint. They carry no creative grade.
+PLAIN_SHARE, PLAIN_TIMING = .30, .5
 LOOKS = [
-    # A "+" look is the same stock with stronger film settings and a fixed
-    # creative grade (see creative_grade); the plain look stays measured.
+    # A "+" look is the same stock with a fixed creative grade (see creative_grade).
     # Reversal stock viewed directly: its clear base limits the reachable white
     # (model gray mean ~0.93 at exposure coordinate 2), so white sits below it.
-    {"id": "kodachrome64", "name": "Kodachrome 64", "title": "Kodachrome 64", "filename": "Kodachrome-64.PF3", "identity_share": .35, "black": .015, "white": .920,
+    {"id": "kodachrome64", "name": "Kodachrome 64", "title": "Kodachrome 64", "filename": "Kodachrome-64.PF3", "identity_share": PLAIN_SHARE, "black": .015, "white": .920, "timing_strength": PLAIN_TIMING,
      "sharpness": 5,
      "native_canon_validated": False,
      "extra_comments": ["Reversal (slide) stock: viewed as a direct positive; fixed film-base white placement."]},
-    {"id": "kodachrome64plus", "name": "Kodachrome 64+", "title": "Kodachrome 64+", "filename": "Kodachrome-64+.PF3", "stock": "kodachrome64", "identity_share": 0.15, "black": 0.012, "white": 0.92, "timing_strength": 0.5, "sharpness": 5, "native_canon_validated": False, "grade": {"midtones": 0.82, "saturation": 1.15, "hues": [[30, 25, 1.2, 0], [260, 30, 1.15, -5]], "highlights": [0.004, 0.012], "shadows": [-0.003, -0.006]}, "extra_comments": ["Reversal (slide) stock: viewed as a direct positive; fixed film-base white placement."]},
-    {"id": "portra400", "name": "Portra 400", "title": "Portra 400", "filename": "Portra-400.PF3", "identity_share": .72, "black": .035, "white": .960, "sharpness": 5},
-    {"id": "portra400plus", "name": "Portra 400+", "title": "Portra 400+", "filename": "Portra-400+.PF3", "stock": "portra400", "identity_share": 0.2, "black": 0.03, "white": 0.96, "timing_strength": 0.35, "sharpness": 5, "native_canon_validated": False, "grade": {"saturation": 0.95, "fade": 0.0, "hues": [[140, 35, 0.8, -12], [55, 25, 1.08, 0]], "highlights": [0.006, 0.018], "shadows": [-0.006, -0.004]}},
-    {"id": "gold200", "name": "Gold 200", "title": "Gold 200", "filename": "Gold-200.PF3", "identity_share": .65, "black": .025, "white": .960, "sharpness": 5},
-    {"id": "gold200plus", "name": "Gold 200+", "title": "Gold 200+", "filename": "Gold-200+.PF3", "stock": "gold200", "identity_share": 0.15, "black": 0.025, "white": 0.96, "timing_strength": 0.3, "sharpness": 5, "native_canon_validated": False, "grade": {"midtones": 0.95, "saturation": 1.1, "hues": [[100, 30, 1.2, -5], [260, 35, 0.85, 0]], "highlights": [0.008, 0.03], "shadows": [0.004, 0.012]}},
-    {"id": "ektar100", "name": "Ektar 100", "title": "Ektar 100", "filename": "Ektar-100.PF3", "identity_share": .52, "black": .020, "white": .965, "sharpness": 5},
-    {"id": "ektar100plus", "name": "Ektar 100+", "title": "Ektar 100+", "filename": "Ektar-100+.PF3", "stock": "ektar100", "identity_share": 0.25, "black": 0.018, "white": 0.965, "timing_strength": 0.5, "sharpness": 5, "native_canon_validated": False, "grade": {"saturation": 1.0, "hues": [[30, 25, 1.06, 0], [255, 30, 1.06, 0]], "shadows": [-0.004, -0.01]}},
-    {"id": "pro400h", "name": "Pro 400H", "title": "Pro 400H", "filename": "Pro-400H.PF3", "identity_share": .78, "black": .040, "white": .960, "sharpness": 5},
-    {"id": "pro400hplus", "name": "Pro 400H+", "title": "Pro 400H+", "filename": "Pro-400H+.PF3", "stock": "pro400h", "identity_share": 0.25, "black": 0.035, "white": 0.96, "timing_strength": 0.4, "sharpness": 5, "native_canon_validated": False, "grade": {"midtones": 0.92, "fade": 0.01, "saturation": 0.85, "hues": [[150, 40, 0.95, 15]], "shadows": [-0.012, -0.008], "highlights": [0.004, -0.002]}},
-    {"id": "trix400", "name": "Tri-X 400", "title": "Tri-X 400", "filename": "Tri-X-400.PF3", "identity_share": .40, "black": .015, "white": .960, "sharpness": 5},
-    {"id": "hp5plus400", "name": "HP5 Plus", "title": "HP5 Plus", "filename": "HP5-Plus.PF3", "identity_share": .55, "black": .020, "white": .960, "sharpness": 5, "native_canon_validated": False,
+    {"id": "kodachrome64plus", "name": "Kodachrome 64+", "title": "Kodachrome 64+", "filename": "Kodachrome-64+.PF3", "stock": "kodachrome64", "identity_share": 0.15, "black": 0.012, "white": 0.92, "timing_strength": 0.5, "sharpness": 5, "native_canon_validated": False, "grade": {"midtones": 0.89, "saturation": 1.09, "hues": [[30, 25, 1.12, 0], [260, 30, 1.09, -3]], "highlights": [0.0024, 0.0072], "shadows": [-0.0018, -0.0036]}, "extra_comments": ["Reversal (slide) stock: viewed as a direct positive; fixed film-base white placement."]},
+    {"id": "portra400", "name": "Portra 400", "title": "Portra 400", "filename": "Portra-400.PF3", "identity_share": PLAIN_SHARE, "black": .035, "white": .960, "timing_strength": PLAIN_TIMING, "sharpness": 5, "native_canon_validated": False},
+    {"id": "portra400plus", "name": "Portra 400+", "title": "Portra 400+", "filename": "Portra-400+.PF3", "stock": "portra400", "identity_share": 0.2, "black": 0.03, "white": 0.96, "timing_strength": 0.35, "sharpness": 5, "native_canon_validated": False, "grade": {"saturation": 0.965, "hues": [[140, 35, 0.86, -8], [55, 25, 1.055, 0]], "highlights": [0.0042, 0.0126], "shadows": [-0.0042, -0.0028]}},
+    {"id": "gold200", "name": "Gold 200", "title": "Gold 200", "filename": "Gold-200.PF3", "identity_share": PLAIN_SHARE, "black": .025, "white": .960, "timing_strength": PLAIN_TIMING, "sharpness": 5, "native_canon_validated": False},
+    {"id": "gold200plus", "name": "Gold 200+", "title": "Gold 200+", "filename": "Gold-200+.PF3", "stock": "gold200", "identity_share": 0.15, "black": 0.025, "white": 0.96, "timing_strength": 0.3, "sharpness": 5, "native_canon_validated": False, "grade": {"midtones": 0.98, "saturation": 1.04, "hues": [[100, 30, 1.08, -2], [260, 35, 0.94, 0]], "highlights": [0.0032, 0.012], "shadows": [0.0016, 0.0048]}},
+    {"id": "ektar100", "name": "Ektar 100", "title": "Ektar 100", "filename": "Ektar-100.PF3", "identity_share": PLAIN_SHARE, "black": .020, "white": .965, "timing_strength": PLAIN_TIMING, "sharpness": 5, "native_canon_validated": False},
+    {"id": "ektar100plus", "name": "Ektar 100+", "title": "Ektar 100+", "filename": "Ektar-100+.PF3", "stock": "ektar100", "identity_share": 0.25, "black": 0.018, "white": 0.965, "timing_strength": 0.5, "sharpness": 5, "native_canon_validated": False, "grade": {"saturation": 1.12, "hues": [[30, 25, 1.1, 0], [255, 30, 1.12, 0]], "shadows": [-0.004, -0.012]}},
+    {"id": "pro400h", "name": "Pro 400H", "title": "Pro 400H", "filename": "Pro-400H.PF3", "identity_share": PLAIN_SHARE, "black": .040, "white": .960, "timing_strength": PLAIN_TIMING, "sharpness": 5, "native_canon_validated": False},
+    {"id": "pro400hplus", "name": "Pro 400H+", "title": "Pro 400H+", "filename": "Pro-400H+.PF3", "stock": "pro400h", "identity_share": 0.25, "black": 0.035, "white": 0.96, "timing_strength": 0.4, "sharpness": 5, "native_canon_validated": False, "grade": {"midtones": 0.945, "fade": 0.007, "saturation": 0.895, "hues": [[150, 40, 0.965, 10]], "shadows": [-0.0084, -0.0056], "highlights": [0.0028, -0.0014]}},
+    {"id": "trix400", "name": "Tri-X 400", "title": "Tri-X 400", "filename": "Tri-X-400.PF3", "identity_share": PLAIN_SHARE, "black": .015, "white": .960, "timing_strength": PLAIN_TIMING, "sharpness": 5, "native_canon_validated": False},
+    {"id": "trix400plus", "name": "Tri-X 400+", "title": "Tri-X 400+", "filename": "Tri-X-400+.PF3", "stock": "trix400", "identity_share": .10, "black": .010, "white": .965, "sharpness": 5, "native_canon_validated": False, "grade": {"midtones": 0.88}},
+    {"id": "hp5plus400", "name": "HP5 Plus", "title": "HP5 Plus", "filename": "HP5-Plus.PF3", "identity_share": PLAIN_SHARE, "black": .020, "white": .960, "timing_strength": PLAIN_TIMING, "sharpness": 5, "native_canon_validated": False,
      "extra_comments": ["Monochrome negative stock, ILFOTEC HC 1+31 development record."]},
-    {"id": "hp5plus400plus", "name": "HP5 Plus+", "title": "HP5 Plus+", "filename": "HP5-Plus+.PF3", "stock": "hp5plus400", "identity_share": .10, "black": .010, "white": .965, "sharpness": 5, "native_canon_validated": False, "grade": {"midtones": 0.92},
+    {"id": "hp5plus400plus", "name": "HP5 Plus+", "title": "HP5 Plus+", "filename": "HP5-Plus+.PF3", "stock": "hp5plus400", "identity_share": .10, "black": .010, "white": .965, "sharpness": 5, "native_canon_validated": False, "grade": {"midtones": 0.88},
      "extra_comments": ["Monochrome negative stock, ILFOTEC HC 1+31 development record."]},
     # The model's densest black sits near 0.08 encoded. The negative fade is a
     # fixed black-point correction applied after the model, not a colour grade.
-    {"id": "infraredcolor", "name": "Infrared Color", "title": "Infrared Color", "filename": "Infrared-Color.PF3", "identity_share": .50, "black": .085, "white": .950, "sharpness": 5, "native_canon_validated": False, "grade": {"fade": -0.12},
+    {"id": "infraredcolor", "name": "Infrared Color", "title": "Infrared Color", "filename": "Infrared-Color.PF3", "identity_share": PLAIN_SHARE, "black": .085, "white": .950, "timing_strength": PLAIN_TIMING, "sharpness": 5, "native_canon_validated": False, "grade": {"fade": -0.12},
      "extra_comments": ["False-colour look from visible RGB only: the camera records no infrared, so foliage and fabrics do not show true infrared reflectance.",
                         "Creative Fotufilm reversal stock, not a named commercial film; fixed black-point correction after the model."]},
-    {"id": "infraredcolorplus", "name": "Infrared Color+", "title": "Infrared Color+", "filename": "Infrared-Color+.PF3", "stock": "infraredcolor", "identity_share": .20, "black": .085, "white": .955, "sharpness": 5, "native_canon_validated": False, "grade": {"fade": -0.16, "midtones": 0.88, "saturation": 1.15, "hues": [[25, 30, 1.3, -6], [205, 35, 1.1, 8]]},
+    {"id": "infraredcolorplus", "name": "Infrared Color+", "title": "Infrared Color+", "filename": "Infrared-Color+.PF3", "stock": "infraredcolor", "identity_share": .20, "black": .085, "white": .955, "sharpness": 5, "native_canon_validated": False, "grade": {"fade": -0.16, "midtones": 0.915, "saturation": 1.1, "hues": [[25, 30, 1.2, -4], [205, 35, 1.07, 5.5]]},
      "extra_comments": ["False-colour look from visible RGB only: the camera records no infrared, so foliage and fabrics do not show true infrared reflectance.",
                         "Creative Fotufilm reversal stock, not a named commercial film; fixed black-point correction after the model."]}
 ]
-
-# Canon native checks were run on these sharpness-0 files, titled "G7X <name>" at
-# the time (see docs/VALIDATION.md).
-# Kept here so that a re-bake carries them into the manifest; validate.py rebuilds
-# each file and rejects the receipt if the look itself has changed.
-NATIVE_RECEIPT_NOTE = "Canon native parser/compiler/DPP receipts were made with this look at sharpness 0 and its earlier title. The released file differs only in control 0x1030 (sharpness 5) and title 0x1002; validate.py rebuilds the checked file and checks its hash against the receipts."
-NATIVE_RECEIPTS = {
-    "portra400": "7c9b1560685f0176586ddc2d8aa3de1a1bc767c0206f085236a080cd5c99d28d",
-    "gold200": "f96faa550bffc52192c5b6d16dfa5535726785ac81d9dd04654bb8e063e61429",
-    "ektar100": "15194b4c96461b9a958cde382498360f5e7e7876d8316e87de365f2e59edcb2a",
-    "pro400h": "bfccf7ec634adfda6ea348ab9cbd9c2b0d0f2bd0d1dcbe919b8c4315c3dc2c91",
-    "trix400": "f2aced9e09aa0724880985a67ca9feecbadaed7c2c041686769d7609a2fdf810",
-}
-
 
 def finish(raw, gray, item):
     """Fixed post-model finishing for one look: timing, creative grade, then any personal grade."""
@@ -184,10 +174,7 @@ def build(engine, size=65, only=None):
         pf3.write_bytes(encoded)
         decoded = parse_profile(encoded, calibration)
         np.testing.assert_allclose(decoded.lut_array(), camera, atol=.5 / 4095 + 1e-10)
-        receipt_fields = {"native_receipt_pf3_sha256": NATIVE_RECEIPTS[item["id"]],
-                          "native_receipt_title": "G7X " + item["name"],
-                          "native_receipt_note": NATIVE_RECEIPT_NOTE} if item["id"] in NATIVE_RECEIPTS else {}
-        records.append({**item, **receipt_fields,
+        records.append({**item,
             "cube": str(cube.relative_to(ROOT)), "cube_size": size, "cube_sha256": sha(cube),
             "pf3": str(pf3.relative_to(ROOT)), "pf3_size": len(encoded), "pf3_sha256": sha(pf3),
             "pf3_grid": 33, "pf3_channel_bits": 12,

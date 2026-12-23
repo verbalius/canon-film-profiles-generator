@@ -6,7 +6,7 @@ from filmprofiles.adaptation import creative_grade
 from filmprofiles.lut import identity
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from bake import LOOKS, NATIVE_RECEIPTS
+from bake import LOOKS, PLAIN_SHARE, PLAIN_TIMING
 
 
 class CreativeGradeTests(unittest.TestCase):
@@ -27,10 +27,12 @@ class CreativeGradeTests(unittest.TestCase):
         self.assertGreaterEqual(np.diff(out.mean(-1)).min(), 0)
 
 
-class ReceiptTests(unittest.TestCase):
-    def test_every_natively_checked_look_keeps_its_receipt_on_a_rebake(self):
-        checked = {x["id"] for x in LOOKS if x.get("native_canon_validated") is not False}
-        self.assertEqual(checked, set(NATIVE_RECEIPTS))
+class PlainLookTests(unittest.TestCase):
+    def test_plain_looks_share_one_rule_and_have_no_creative_grade(self):
+        for look in (x for x in LOOKS if "stock" not in x):
+            self.assertEqual((look["identity_share"], look["timing_strength"]), (PLAIN_SHARE, PLAIN_TIMING))
+            # Infrared Color's fade is a black-point correction.
+            self.assertLessEqual(set(look.get("grade", {})), {"fade"} if look["id"] == "infraredcolor" else set())
 
 
 if __name__ == "__main__":

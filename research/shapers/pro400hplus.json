@@ -32789,24 +32789,24 @@
   "white": 0.96,
   "timing_strength": 0.4,
   "grade": {
-    "midtones": 0.92,
-    "fade": 0.01,
-    "saturation": 0.85,
+    "midtones": 0.945,
+    "fade": 0.007,
+    "saturation": 0.895,
     "hues": [
       [
         150,
         40,
-        0.95,
-        15
+        0.965,
+        10
       ]
     ],
     "shadows": [
-      -0.012,
-      -0.008
+      -0.0084,
+      -0.0056
     ],
     "highlights": [
-      0.004,
-      -0.002
+      0.0028,
+      -0.0014
     ]
   },
   "model_exposure_domain": [

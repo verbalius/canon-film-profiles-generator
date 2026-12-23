@@ -39,20 +39,11 @@ def validate():
         reconstructed = dict(parse_profile(build_profile(expected, item["title"], calibration, sharpness=item.get("sharpness", 0)), calibration).fields)
         reconstructed.update(extra)
         assert encode_fields(reconstructed, calibration) == raw
-        if "native_receipt_pf3_sha256" in item:
-            # Canon's native checks ran on the same look at sharpness 0 under an
-            # earlier title. Rebuild that file; it must differ from the release
-            # only in the sharpness control 0x1030 and the title 0x1002.
-            receipt = dict(parse_profile(build_profile(expected, item["native_receipt_title"], calibration), calibration).fields)
-            receipt.update(extra)
-            receipt_raw = encode_fields(receipt, calibration)
-            assert hashlib.sha256(receipt_raw).hexdigest() == item["native_receipt_pf3_sha256"]
-            assert {k for k in receipt if receipt[k] != reconstructed[k]} <= {0x1030, 0x1002}
         assert cube.table.min() > 1e-9 and cube.table.max() < 1 - 1e-9, "Hard-clipped colours in " + item["id"]
         gray = np.linspace(0, 1, 8193)
         response = cube.apply(np.stack([gray] * 3, axis=-1))
         assert np.min(np.diff(response.mean(axis=-1))) > 0, "Flat or reversed gray interval"
-        if item["id"] in {"trix400", "hp5plus400", "hp5plus400plus"}:
+        if item["id"] in {"trix400", "trix400plus", "hp5plus400", "hp5plus400plus"}:
             assert np.ptp(cube.table, axis=-1).max() < 2e-5
     examples = json.loads((ROOT / "research/example-renders.json").read_text())
     sources = json.loads((ROOT / "research/example-sources.json").read_text())["images"]
@@ -69,18 +60,11 @@ def validate():
         assert hashlib.sha256((ROOT / row["output"]).read_bytes()).hexdigest() == row["sha256"]
         look = next(x for x in manifest["looks"] if x["id"] == row["look"])
         assert row["lut_sha256"] == look["cube_sha256"]
-    # Final native receipts must refer to the exact released files.
-    native_path = ROOT / "research/canon-native-validation.json"
-    if native_path.exists():
-        native_text = native_path.read_text()
-        for row in manifest["looks"]:
-            # Looks added after the native Canon runs are flagged in the
-            # manifest and documented as not natively validated.
-            if row.get("native_canon_validated") is False:
-                assert row["pf3_sha256"] not in native_text
-                continue
-            receipted = row.get("native_receipt_pf3_sha256", row["pf3_sha256"])
-            assert receipted in native_text, "Stale native Canon validation receipt"
+    # Canon's native reports cover earlier versions of five looks, so no released
+    # file may claim them.
+    native_text = (ROOT / "research/canon-native-validation.json").read_text()
+    for row in manifest["looks"]:
+        assert row["native_canon_validated"] is False and row["pf3_sha256"] not in native_text
     print(f"Verified {len(looks)} LUTs, exact PF3 reconstruction, gray continuity and {len(examples['renders'])} linked examples.")
 
 

@@ -14,10 +14,13 @@ hashes: `research/example-sources.json`.
 Taken by the repository owner; included here as look examples.
 
 <!-- photos:start -->
+- `img-8761.jpg`: Toy café in sunlight (main comparison scene)
 - `img-9059.jpg`: Salvia and red flowers (colour comparison scene)
 - `img-9367.jpg`: Street corner
-- `img-9554.jpg`: Boats on a calm bay (main comparison scene)
+- `img-9554.jpg`: Boats on a calm bay
 - `img-8982.jpg`: Exhibition hall at dusk
+- `img-9285.jpg`: Autumn trees in a park
+- `img-9400.jpg`: Forest road in autumn
 - `img-9417.jpg`: Geese by a pond
 - `img-9549.jpg`: Fishing nets and floats
 - `img-9557.jpg`: Dog on a tiled balcony
